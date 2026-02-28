@@ -1,0 +1,88 @@
+SELECT DATEDIFF (dd, '20060920', GETDATE()) as 'DIA QUE HE VIVIDO'
+
+SELECT DATENAME (dw, '20060920') as 'DIA DE LA SEMANA EN LA QUE NACI'
+
+CREATE DATABASE PRUEBAN
+
+USE PRUEBAN
+
+CREATE TABLE Producto(	
+	Id INT NOT NULL PRIMARY KEY,
+	Nombre VARCHAR(30),
+	Precio MONEY
+)
+
+CREATE TABLE Venta(
+	id_venta INT NOT NULL PRIMARY KEY,
+	Fechacompra DATE, 
+	Id INT,
+	Cantidad INT, 
+	CONSTRAINT Id FOREIGN KEY (Id) 
+	REFERENCES Producto(Id) ON DELETE CASCADE ON UPDATE CASCADE
+)
+
+INSERT INTO Producto(Id, Nombre, Precio) VALUES(1, 'Pedro', 30.00)
+
+INSERT INTO Producto(Id, Nombre, Precio) VALUES(2, 'Paracetamol', 130.00)
+
+INSERT INTO Producto(Id, Nombre, Precio) VALUES(3, 'Julia', 987.00)
+
+INSERT INTO Venta VALUES(1, CONVERT(DATE, GETDATE()), 1, 23)
+
+INSERT INTO Venta VALUES(2, CONVERT(DATE, GETDATE()), 2, 4)
+
+INSERT INTO Venta VALUES(3, CONVERT(DATE, GETDATE()), 3, 1)
+
+SELECT * FROM Producto
+
+SELECT * FROM Venta
+
+ALTER TABLE Producto 
+
+--IDENTITY(X,Y) X como el valor d inicio y Y como el tamaño del incremento
+
+--Actividad 8
+
+CREATE DATABASE BDAEROLINEA
+
+USE BDAEROLINEA
+
+CREATE TABLE Direccion (
+	direccionId INT NOT NULL PRIMARY KEY,
+	calle VARCHAR(50) NOT NULL,
+	numero VARCHAR(10) NOT NULL, 
+	colonia VARCHAR(50) NOT NULL,
+	codigoPostal VARCHAR(5) NOT NULL
+)
+
+CREATE TABLE TipoEmpleado(
+	idTipoEmpleado INT NOT NULL PRIMARY KEY,
+	tipoEmpleado VARCHAR(50) NOT NULL, 
+	sueldoMaximo MONEY NOT NULL,
+	esDeVuelo BIT NOT NULL,
+)
+
+CREATE TABLE TipoAvion(
+	idTipoAvion INT NOT NULL PRIMARY KEY,
+	tipoAvion VARCHAR(50) NOT NULL,
+	fabricante VARCHAR(50) NOT NULL,
+	numAsientos INT NOT NULL
+)
+
+CREATE TABLE TipoCliente(
+	idTipoCliente INT NOT NULL,
+	tipoCliente VARCHAR(50) NOT NULL,
+	descuento INT NOT NULL
+)
+
+CREATE TABLE Aerolinea(
+	AerolineaId INT NOT NULL PRIMARY KEY,
+	nacional BIT NOT NULL,
+	Nombre VARCHAR(50) NOT NULL,
+	telefono VARCHAR(50) NOT NULL,
+	direccionId INT NOT NULL,
+	CONSTRAINT direccionId FOREIGN KEY (direccionId)
+	REFERENCES Direccion(direccionId) ON UPDATE CASCADE
+)
+
+

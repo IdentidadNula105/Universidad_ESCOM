@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(300deg, hsl(217, 96%, 81%) 0%, #c2e9fb 100%);
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    display: flex;
+    margin: 2rem 4rem 0 4rem;
+}
+
+img,
+a {
+    height: 2rem;
+    margin-right: 1rem;
+    transition: transform 0.3s ease;
+}
+
+header>a:hover {
+    transform: translateX(-5px);
+}
+
+h3 {
+    font-size: x-large;
+    color: #3868ba;
+}
+
+main>div {
+    grid-column: 1;
+}
+
+.container {
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin: 4rem;
+    margin-top: 2rem;
+    padding: 2rem 3.5rem 2rem 3.5rem;
+    grid-column: 2;
+}
+
+.ilustracion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transform: translateX(0);
+    transition: all 0.8s ease;
+    z-index: -1;
+}
+
+.img-login {
+    display: block;
+    width: 50%;
+    height: auto;
+}
+
+.bg {
+    position: absolute;
+    top: 0;
+    right: 12%;
+    height: 80vh;
+    width: 100%;
+    z-index: -2;
+    user-select: none;
+}
+
+.izq {
+    grid-column: 1/5;
+}
+
+.der {
+    grid-column: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.btn {
+    cursor: pointer;
+    padding: 8px 28px;
+    font-family: "Inter", sans-serif;
+    width: 9rem;
+    height: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn_pagar {
+    background-color: rgb(231, 0, 0);
+    font-size: 16px;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 14px;
+    border: none;
+    display: flex;
+    align-items: center;
+    max-height: 3rem;
+    margin: auto;
+}
+
+.btn_pagar:hover {
+    background-color: rgb(199, 1, 1);
+}
+
+
+
+strong {
+    margin-right: 0.5rem;
+}
+
+.p1 {
+    margin-bottom: 1.3rem;
+}
+
+
+.linea {
+    display: block;
+    border-color: #EAEAEA;
+    width: 100%;
+    margin: 1.3rem 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.der>p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.st {
+    font-size: small;
+    margin-bottom: 0.5rem;
+    color: #ACA5A0;
+}
+
+.t {
+    margin-bottom: 1rem;
+}

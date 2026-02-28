@@ -1,0 +1,74 @@
+<!--los atributos se forman como: nombre_atributo="valor" -->
+<!--
+Tips para acentos:
+- á -> &aacute, <- la coma si es importante
+- é -> &eactue,
+- ñ -> &ntilde
+-->
+
+<!--
+Tipos de etiquetas:
+Inline: es aquella que ocupa el espacio minimo necesario en horizontal y permite que 
+otro elemento se coloque a su lado. Entre la más usada estan: <a>, <span>, <b>.
+<span> -> darle formato particular a un texto. Ej: <h1> <span style="color:red">xd</span> lol</h1>
+
+Bloque: es aquella que ocups todo el ancho disponible de la página o contenedor. Ejemplos:
+<h1>, <h2>, ..., <p>, <ul>, <li>, <div>, <section>, <artcile>, <footer>, <table>.
+-->
+
+<!--
+Etiquetas para definir la esctructura del BODY:
+<header> -> define la cabecera del cuerpo o secciones dentro del cuerpo
+<nav> -> define una diviion de ayuda para la navegacion, como el menu el 
+    principal de la pagina o bloques de enlaces necesarios en el sitio web,
+<article> -> representa un articulo independiente ¿, como un mensaje del foro, 
+    art de revista, entrada de blog, comentario, etc
+<footer> -> define el pie del cuerpo o de secciones dentro del cuerpo. Informacion de contacto, derechos de autor
+<aside> ->barra lateral
+<main> -> informacion principal
+-->
+<!DOCTYPE html><!--Declara el tipo de documento, el navegador lo usa para construir la pagina-->
+<html lang="en"><!--Especifica el idioma de la pagina-->
+    <head><!--Cabecera: se define el titulo de la pagina web, tipo de codificacion de caracteres, 
+        archivos externos o codigos necesarios para ejecutar la pagina, 
+        . Los elementos que se muestran de aqui son el nombre y el icono-->
+        <title>Mi primera pagina web</title>
+        <meta charset="UTF-8">
+        <meta name="Author" content="Josue Ramses">
+        <meta name="keywords" content="HTML, CSS, JAVASCRIPT"><!--
+        <meta name="" content="" charset="" >
+        Definir la codificacion de los carecteres:
+        name -> describe el tipo de metadato
+        content -> especifica el valor
+        charset -> tipo de codificacion (UTF-8)
+        -->
+        <link><!--Especifica la relacion del HTML con un documento externo-->
+        <style></style><!--Declarar y definir estilos CSS para el html-->
+        <script></script><!--Declarar y definir codigo Js-->
+    </head>
+    <body><!--
+        Define el cuerpo de la pagina y todo el contenido visible de la pagina (textos, imagenes, videos, tablas. secciones, etc)
+        -->
+        <h1>Hola Mundo!!</h1>
+        <h1> <span style="color:red">xd</span> lol</h1>
+        <a href="https://quillbot.com/es/generador/folders/4vtwooHwOPPvYn2wMFU8UQ/lists/43jkri9jJPP931tdigE4PH/sources/6g3jxBoytqRs6NNU8BIS4V" target="_blank">Un enlace mamalon</a><!-- el target blank abre una nueva ventana-->
+        <ul type="square"><!--Lista desordenada-->
+            <li><strong>Elemento 1</strong></li>
+            <li><b>Elemento 2</b></li>
+            <li>Elemento 3</li>
+        </ul>
+        <dl>
+            <dt>Concepto1:</dt>
+            <dd>Definicion1</dd>
+            <dt>Concepto2:</dt>
+            <dd>Definicion2</dd>
+            <dt>Concepto3:</dt>
+            <dd>Definicion3</dd>
+        </dl>
+        <ol type="I"><!--Lista ordenada-->
+            <li>xd1</li>
+            <li>xd2</li>
+            <li>xd3</li>
+        </ol>
+    </body>
+</html>

@@ -1,0 +1,837 @@
+04-Jan-2026 08:30:01.230 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+04-Jan-2026 08:30:01.230 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+04-Jan-2026 08:30:01.231 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@3ece79fe')
+04-Jan-2026 09:58:43.928 SEVERE [http-nio-8080-exec-12] org.apache.catalina.core.ApplicationDispatcher.invoke El Servlet.service() para servlet [jsp] lanzó una excepción
+	org.apache.jasper.JasperException: No se puede compilar la clase para JSP: 
+
+Ha tenido lugar un error en la línea: [14] en el fichero java generado: [C:\Users\diaza\Desktop\Hospital_TRJ\Otros\apache-tomcat-11.0.14-windows-x64\apache-tomcat-11.0.14\work\Catalina\localhost\TrujiPro\org\apache\jsp\verDatosEmpleado_jsp.java]
+Only a type can be imported. Controlador.Doctor resolves to a package
+
+Ha tenido lugar un error en la línea: [15] en el fichero java generado: [C:\Users\diaza\Desktop\Hospital_TRJ\Otros\apache-tomcat-11.0.14-windows-x64\apache-tomcat-11.0.14\work\Catalina\localhost\TrujiPro\org\apache\jsp\verDatosEmpleado_jsp.java]
+Only a type can be imported. ModeloDAO.DoctorDAO resolves to a package
+
+Ha tenido lugar un error en la línea: [48] en el archivo jsp: [/verDatosEmpleado.jsp]
+Type mismatch: cannot convert from Empleado to ArrayList<Object>
+45:     <main>
+46:         <%
+47:         EmpleadoDAO empdao = new EmpleadoDAO();
+48:         ArrayList<Object> list = empdao.consultarEmpleado((int)request.getAttribute("idusu"));
+49:         Empleado e = (Empleado)list.getLast();
+50:         Domicilio d = (Domicilio)list.getFirst();
+51:         %>
+
+
+Ha tenido lugar un error en la línea: [59] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getEtcString() is undefined for the type Empleado
+56:                 </div>
+57:                 <div class="p1">
+58:                     <p><strong>CURP: </strong><%= e.getCurp() %></p>
+59:                     <p><strong>Estado civil: </strong><%= e.getEtcString() %></p>
+60:                     <p><strong>Fecha de nacimiento: </strong><%= e.getFechanaci() %></p>
+61:                     <p><strong>Edad: </strong><%= e.getEdad() %></p>
+62:                     <p><strong>Telefono: </strong><%= e.getTelef() %></p>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListdia() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListhorini() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListhorfin() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [88] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getRfc() is undefined for the type Empleado
+85:                     %>
+86:                 </div>
+87:                 <div class="p1">
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+
+
+Ha tenido lugar un error en la línea: [90] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getNss() is undefined for the type Empleado
+87:                 <div class="p1">
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+
+
+Ha tenido lugar un error en la línea: [91] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getTurnoString() is undefined for the type Empleado
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+94:                 </div>
+
+
+Ha tenido lugar un error en la línea: [93] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getTpcont() is undefined for the type Empleado
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+94:                 </div>
+95:                 <div class="p1">
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+
+
+Ha tenido lugar un error en la línea: [98] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getIdpue() is undefined for the type Empleado
+95:                 <div class="p1">
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+
+
+Ha tenido lugar un error en la línea: [99] en el archivo jsp: [/verDatosEmpleado.jsp]
+DoctorDAO cannot be resolved to a type
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+
+
+Ha tenido lugar un error en la línea: [99] en el archivo jsp: [/verDatosEmpleado.jsp]
+DoctorDAO cannot be resolved to a type
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+
+
+Ha tenido lugar un error en la línea: [100] en el archivo jsp: [/verDatosEmpleado.jsp]
+Doctor cannot be resolved to a type
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+103:                     <p><strong>Cédula: </strong><%= doc.getCed() %></p>
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:70)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:189)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:523)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:367)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:339)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:325)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:585)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:368)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:330)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:281)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:513)
+		at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:333)
+		at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:262)
+		at Controlador.Controlador.doPost(Controlador.java:781)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 09:58:43.929 SEVERE [http-nio-8080-exec-12] org.apache.catalina.core.StandardWrapperValve.invoke El Servlet.service() para el servlet [Controlador] en el contexto con ruta [/TrujiPro] lanzó la excepción [org.apache.jasper.JasperException: No se puede compilar la clase para JSP: 
+
+Ha tenido lugar un error en la línea: [14] en el fichero java generado: [C:\Users\diaza\Desktop\Hospital_TRJ\Otros\apache-tomcat-11.0.14-windows-x64\apache-tomcat-11.0.14\work\Catalina\localhost\TrujiPro\org\apache\jsp\verDatosEmpleado_jsp.java]
+Only a type can be imported. Controlador.Doctor resolves to a package
+
+Ha tenido lugar un error en la línea: [15] en el fichero java generado: [C:\Users\diaza\Desktop\Hospital_TRJ\Otros\apache-tomcat-11.0.14-windows-x64\apache-tomcat-11.0.14\work\Catalina\localhost\TrujiPro\org\apache\jsp\verDatosEmpleado_jsp.java]
+Only a type can be imported. ModeloDAO.DoctorDAO resolves to a package
+
+Ha tenido lugar un error en la línea: [48] en el archivo jsp: [/verDatosEmpleado.jsp]
+Type mismatch: cannot convert from Empleado to ArrayList<Object>
+45:     <main>
+46:         <%
+47:         EmpleadoDAO empdao = new EmpleadoDAO();
+48:         ArrayList<Object> list = empdao.consultarEmpleado((int)request.getAttribute("idusu"));
+49:         Empleado e = (Empleado)list.getLast();
+50:         Domicilio d = (Domicilio)list.getFirst();
+51:         %>
+
+
+Ha tenido lugar un error en la línea: [59] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getEtcString() is undefined for the type Empleado
+56:                 </div>
+57:                 <div class="p1">
+58:                     <p><strong>CURP: </strong><%= e.getCurp() %></p>
+59:                     <p><strong>Estado civil: </strong><%= e.getEtcString() %></p>
+60:                     <p><strong>Fecha de nacimiento: </strong><%= e.getFechanaci() %></p>
+61:                     <p><strong>Edad: </strong><%= e.getEdad() %></p>
+62:                     <p><strong>Telefono: </strong><%= e.getTelef() %></p>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListdia() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListhorini() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListhorfin() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [88] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getRfc() is undefined for the type Empleado
+85:                     %>
+86:                 </div>
+87:                 <div class="p1">
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+
+
+Ha tenido lugar un error en la línea: [90] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getNss() is undefined for the type Empleado
+87:                 <div class="p1">
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+
+
+Ha tenido lugar un error en la línea: [91] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getTurnoString() is undefined for the type Empleado
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+94:                 </div>
+
+
+Ha tenido lugar un error en la línea: [93] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getTpcont() is undefined for the type Empleado
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+94:                 </div>
+95:                 <div class="p1">
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+
+
+Ha tenido lugar un error en la línea: [98] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getIdpue() is undefined for the type Empleado
+95:                 <div class="p1">
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+
+
+Ha tenido lugar un error en la línea: [99] en el archivo jsp: [/verDatosEmpleado.jsp]
+DoctorDAO cannot be resolved to a type
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+
+
+Ha tenido lugar un error en la línea: [99] en el archivo jsp: [/verDatosEmpleado.jsp]
+DoctorDAO cannot be resolved to a type
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+
+
+Ha tenido lugar un error en la línea: [100] en el archivo jsp: [/verDatosEmpleado.jsp]
+Doctor cannot be resolved to a type
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+103:                     <p><strong>Cédula: </strong><%= doc.getCed() %></p>
+
+
+Stacktrace:] con causa raíz
+	org.apache.jasper.JasperException: No se puede compilar la clase para JSP: 
+
+Ha tenido lugar un error en la línea: [14] en el fichero java generado: [C:\Users\diaza\Desktop\Hospital_TRJ\Otros\apache-tomcat-11.0.14-windows-x64\apache-tomcat-11.0.14\work\Catalina\localhost\TrujiPro\org\apache\jsp\verDatosEmpleado_jsp.java]
+Only a type can be imported. Controlador.Doctor resolves to a package
+
+Ha tenido lugar un error en la línea: [15] en el fichero java generado: [C:\Users\diaza\Desktop\Hospital_TRJ\Otros\apache-tomcat-11.0.14-windows-x64\apache-tomcat-11.0.14\work\Catalina\localhost\TrujiPro\org\apache\jsp\verDatosEmpleado_jsp.java]
+Only a type can be imported. ModeloDAO.DoctorDAO resolves to a package
+
+Ha tenido lugar un error en la línea: [48] en el archivo jsp: [/verDatosEmpleado.jsp]
+Type mismatch: cannot convert from Empleado to ArrayList<Object>
+45:     <main>
+46:         <%
+47:         EmpleadoDAO empdao = new EmpleadoDAO();
+48:         ArrayList<Object> list = empdao.consultarEmpleado((int)request.getAttribute("idusu"));
+49:         Empleado e = (Empleado)list.getLast();
+50:         Domicilio d = (Domicilio)list.getFirst();
+51:         %>
+
+
+Ha tenido lugar un error en la línea: [59] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getEtcString() is undefined for the type Empleado
+56:                 </div>
+57:                 <div class="p1">
+58:                     <p><strong>CURP: </strong><%= e.getCurp() %></p>
+59:                     <p><strong>Estado civil: </strong><%= e.getEtcString() %></p>
+60:                     <p><strong>Fecha de nacimiento: </strong><%= e.getFechanaci() %></p>
+61:                     <p><strong>Edad: </strong><%= e.getEdad() %></p>
+62:                     <p><strong>Telefono: </strong><%= e.getTelef() %></p>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListdia() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListhorini() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [82] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getListhorfin() is undefined for the type Empleado
+79:                     <%
+80:                     for(int i=0; i<5; i++){
+81:                     %>
+82:                     <p><strong><%= e.getListdia()[i] %>: </strong> <%= e.getListhorini()[i] %>:<%= e.getListhorfin()[i] %></p>
+83:                     <%
+84:                     }
+85:                     %>
+
+
+Ha tenido lugar un error en la línea: [88] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getRfc() is undefined for the type Empleado
+85:                     %>
+86:                 </div>
+87:                 <div class="p1">
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+
+
+Ha tenido lugar un error en la línea: [90] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getNss() is undefined for the type Empleado
+87:                 <div class="p1">
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+
+
+Ha tenido lugar un error en la línea: [91] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getTurnoString() is undefined for the type Empleado
+88:                     <p><strong>RFC: </strong> <%= e.getRfc() %></p>
+89:                     <p><strong>Fecha de contratación: </strong> <%= e.getFechcont() %></p>
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+94:                 </div>
+
+
+Ha tenido lugar un error en la línea: [93] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getTpcont() is undefined for the type Empleado
+90:                     <p><strong>NSS: </strong> <%= e.getNss() %></p>
+91:                     <p><strong>Turno: </strong> <%= e.getTurnoString() %></p>
+92:                     <p><strong>Salario: $</strong> <%= (double)e.getSalario() %></p>
+93:                     <p><strong>Tipo de contrato: </strong> <%= e.getTpcont() %></p>
+94:                 </div>
+95:                 <div class="p1">
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+
+
+Ha tenido lugar un error en la línea: [98] en el archivo jsp: [/verDatosEmpleado.jsp]
+The method getIdpue() is undefined for the type Empleado
+95:                 <div class="p1">
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+
+
+Ha tenido lugar un error en la línea: [99] en el archivo jsp: [/verDatosEmpleado.jsp]
+DoctorDAO cannot be resolved to a type
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+
+
+Ha tenido lugar un error en la línea: [99] en el archivo jsp: [/verDatosEmpleado.jsp]
+DoctorDAO cannot be resolved to a type
+96:                     <p><strong>Puesto: </strong><%= e.getPuesto() %></p>
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+
+
+Ha tenido lugar un error en la línea: [100] en el archivo jsp: [/verDatosEmpleado.jsp]
+Doctor cannot be resolved to a type
+97:                 </div>
+98:                <%if(e.getIdpue()==1){
+99:                 DoctorDAO docdao = new DoctorDAO();
+100:                 Doctor doc = docdao.consultarDoctor(e.getIdemp());
+101:                 %>
+102:                 <div class="p1">
+103:                     <p><strong>Cédula: </strong><%= doc.getCed() %></p>
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:70)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:189)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:523)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:367)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:339)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:325)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:585)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:368)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:330)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:281)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:513)
+		at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:333)
+		at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:262)
+		at Controlador.Controlador.doPost(Controlador.java:781)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 16:54:43.601 SEVERE [http-nio-8080-exec-241] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: Cannot parse null string
+		at java.base/java.lang.Integer.parseInt(Integer.java:526)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:612)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 16:55:52.735 SEVERE [http-nio-8080-exec-252] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: Cannot parse null string
+		at java.base/java.lang.Integer.parseInt(Integer.java:526)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:612)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 16:56:28.193 SEVERE [http-nio-8080-exec-254] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: Cannot parse null string
+		at java.base/java.lang.Integer.parseInt(Integer.java:526)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:612)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 16:58:17.278 SEVERE [http-nio-8080-exec-258] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: Cannot parse null string
+		at java.base/java.lang.Integer.parseInt(Integer.java:526)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:612)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 16:58:30.364 SEVERE [http-nio-8080-exec-258] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: Cannot parse null string
+		at java.base/java.lang.Integer.parseInt(Integer.java:526)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:612)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 17:11:22.496 SEVERE [http-nio-8080-exec-262] org.apache.catalina.core.StandardWrapperValve.invoke El Servlet.service() para el servlet [jsp] en el contexto con ruta [/TrujiPro] lanzó la excepción [Ha sucedido una excepción al procesar la página JSP [/registrarEmpleado5.jsp] en línea [44]
+
+41:                 <input type="hidden" name="pape" value="<%=request.getAttribute("pape")%>">
+42:                 <input type="hidden" name="sape" value="<%=request.getAttribute("sape")%>">
+43:                 <input type="hidden" name="curp" value="<%=request.getAttribute("curp")%>">
+44:                 <input type="hidden" name="etc" value="<%=(int)request.getAttribute("etc")%>">
+45:                 <input type="hidden" name="fchn" value="<%=(Date)request.getAttribute("fchn")%>">
+46:                 <input type="hidden" name="tel" value="<%=request.getAttribute("tel")%>">
+47:                 <input type="hidden" name="sex" value="<%=(int)request.getAttribute("sex")%>">
+
+
+Stacktrace:] con causa raíz
+	java.lang.NullPointerException: Cannot invoke "java.lang.Integer.intValue()" because the return value of "jakarta.servlet.http.HttpServletRequest.getAttribute(String)" is null
+		at org.apache.jsp.registrarEmpleado5_jsp._jspService(registrarEmpleado5_jsp.java:175)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:64)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:428)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:330)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:281)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 23:09:08.226 SEVERE [http-nio-8080-exec-328] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: For input string: "64210699795"
+		at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+		at java.base/java.lang.Integer.parseInt(Integer.java:564)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:601)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 23:10:00.168 SEVERE [http-nio-8080-exec-330] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: For input string: "64210699795"
+		at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+		at java.base/java.lang.Integer.parseInt(Integer.java:564)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:601)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 23:11:19.611 SEVERE [http-nio-8080-exec-331] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: For input string: "64210699795"
+		at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+		at java.base/java.lang.Integer.parseInt(Integer.java:564)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:601)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 23:19:53.286 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+04-Jan-2026 23:19:53.286 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+04-Jan-2026 23:20:35.277 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+04-Jan-2026 23:20:35.277 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+04-Jan-2026 23:20:35.279 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@4351ed61')
+04-Jan-2026 23:24:10.955 SEVERE [http-nio-8080-exec-21] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() para servlet [Controlador] lanzó excepción
+	java.lang.NumberFormatException: For input string: "64210699795"
+		at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+		at java.base/java.lang.Integer.parseInt(Integer.java:564)
+		at java.base/java.lang.Integer.parseInt(Integer.java:661)
+		at Controlador.Controlador.doPost(Controlador.java:601)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+04-Jan-2026 23:44:07.600 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+04-Jan-2026 23:44:07.600 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+04-Jan-2026 23:44:34.270 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+04-Jan-2026 23:44:34.270 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+04-Jan-2026 23:44:34.271 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@3d53e6f7')

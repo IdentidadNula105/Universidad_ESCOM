@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(120deg, #d2e9c7 0%, #a0e9aa 100%);
+    font-family: "Inter", sans-serif;
+    display: flex;
+    position: relative;
+}
+
+.main{
+    width: 100%;
+}
+
+.container{
+    margin-top: 2rem !important;   
+    width: 80%;
+    background-color: white;
+    margin: auto;
+    padding: 1.5rem;
+    border-radius: 26px;
+    box-shadow: -1px 1px 3px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: -1px 1px 3px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: -1px 1px 3px 0px rgba(0, 0, 0, 0.75);
+}
+
+textarea{
+    display: block;
+    margin-bottom: 1rem;
+    width: 100%;
+    resize: vertical;
+    height: 60px;
+    min-height: 22px;
+    max-height: 180px;
+    border-radius: 8px;
+    margin-top: 5px;
+    padding: 3px 5px;
+    font-family: "Inter", sans-serif;
+}
+
+h3{
+    color: #5085E3;
+    font-size: 25px;
+    margin-bottom: 0.750rem;
+}
+
+.btn-back {
+    border: 2px solid #3751FE;
+    color: #3751FE;
+    background-color: white;
+    cursor: pointer;
+    padding: 8px 28px;
+    font-family: "Inter", sans-serif;
+    margin-left: 2.5rem;
+    text-decoration: none;
+    margin-right: 1rem;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.btn-back:hover {
+    background-color: rgb(238, 238, 238);
+}
+
+
+.btn_login {
+    background-color: #6089D0;
+    color: white;
+    border-radius: 5px;
+    padding: 11px 34px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 300;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+}
+
+.btn_login:hover {
+    background-color: #5d80be;
+}
+
+input{
+    display: block;
+    width: 100%;
+    padding: 4px;
+    margin: 5px 0;
+}
+
+.eliminar{
+    background-color: red;
+    border-color: red;
+    color: white;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.3);
+
+}
+
+.h32{
+    margin-top: 8px;
+}
+
+.tratamiento{
+    margin: 25px 0;
+}
+
+.agregar{
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    padding: 11px 34px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 300;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+}
+
+.agregar:hover{
+    background-color: rgb(1, 109, 1);
+}
+
+.seccion-botones{
+    display: flex;
+    justify-content: space-between;
+}

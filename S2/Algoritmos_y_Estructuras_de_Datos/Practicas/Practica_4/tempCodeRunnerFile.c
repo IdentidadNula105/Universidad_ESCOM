@@ -1,0 +1,10 @@
+    nvo[9]=crearNodoArb(NULL, NULL, crearchar(uno));
+                nvo[8]=crearNodoArb(fun->der, nvo[9], crearchar(dif));
+                nvo[7]=crearNodoArb(fun->izq, nvo[8], crearchar(expo));
+                nvo[6]=crearNodoArb(fun->der, nvo[7], crearchar(prod));
+                nvo[5]=crearNodoArb(nvo[6], Derivador(fun->izq), crearchar(prod));
+                nvo[4]=crearNodoArb(fun->izq, fun->der, crearchar(expo));
+                nvo[3]=crearNodoArb(fun->izq, NULL, ln);
+                nvo[2]=crearNodoArb(nvo[4],nvo[3], crearchar(prod));
+                nvo[1]=crearNodoArb(nvo[2], Derivador(fun->der), crearchar(prod));
+                nvo[0]=crearNodoArb(nvo[5], nvo[1], crearchar(sum));

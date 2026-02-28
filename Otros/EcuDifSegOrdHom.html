@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Formulario EDO 2º orden</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+:root{font-family:Inter, system-ui, sans-serif;}
+body{width:100%;display:flex; justify-content: center; flex-direction: column; align-items:center;/*background:#0099ff;*/color:#0f172a; font-family: QuickSand;}
+h1{font-size:1.6rem;}
+.card{background:white;height: 35vh;border-radius:10px;padding:18px;margin-block:20px; box-shadow:0 6px 18px rgba(16,24,40,0.06); display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 5vh; }
+.card2{background:white;height: 15vh;border-radius:10px;padding:18px;margin-block:20px; box-shadow:0 6px 18px rgba(16,24,40,0.06); display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 5vh; }
+input[type=number]{width:50px;padding:8px;border-radius:6px;border:1px solid #cbd5e1}
+.controls{display:flex;gap:4vw;flex-wrap:wrap; /*background-color: #0f172a;*/ justify-content: center;}
+button{padding:10px 14px;border-radius:8px;border:0;background:#259b3d;color:white;cursor:pointer}
+button.ghost{}
+.oculto{display: none}
+#formchido{ display: flex; flex-direction: column; gap:5vh; align-items: center; justify-content: center;}
+.text{}
+.parametros{}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="js/alerta.js"></script>
+</head>
+<body>
+<div class="card">
+    <h1 class="text">Ecuación Diferencial Lineal Homogénea de 2º orden</h1>
+    <form id="formchido">
+        <div class="parametros">
+            <input id="a" name="a" type="number" step="any" required />
+            y'' +
+            <input id="b" name="b" type="number" step="any" required />
+            y' + 
+            <input id="c" name="c" type="number" step="any" required />
+            y = 0
+        </div>
+    <div class="controls">
+        <button type="submit" name="accion" value="resolver">Resolver</button>
+        <a href="TeoriaEDSO.html" type="submit" name="accion">Mostrar teoría</a>
+    </div>
+    </form>
+</div>
+<div id="resultado" class="oculto"></div>
+<script src="EcDifSeg.js"></script>
+</body>
+</html>

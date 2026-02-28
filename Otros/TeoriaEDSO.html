@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Formulario EDO 2º orden</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+:root{font-family:Inter, system-ui, sans-serif;}
+body{width:100%;display:flex; justify-content: center; flex-direction: column; align-items:center;/*background:#0099ff;*/color:#0f172a; font-family: QuickSand;}
+h1{font-size:1.6rem;}
+.card{background:white;height: 35vh;border-radius:10px;padding:18px;margin-block:20px; box-shadow:0 6px 18px rgba(16,24,40,0.06); display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 5vh; }
+.card2{background:white;height: 15vh;border-radius:10px;padding:18px;margin-block:20px; box-shadow:0 6px 18px rgba(16,24,40,0.06); display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 5vh; }
+input[type=number]{width:50px;padding:8px;border-radius:6px;border:1px solid #cbd5e1}
+.controls{display:flex;gap:4vw;flex-wrap:wrap; /*background-color: #0f172a;*/ justify-content: center;}
+button{padding:10px 14px;border-radius:8px;border:0;background:#259b3d;color:white;cursor:pointer}
+button.ghost{}
+.oculto{display: none}
+#formchido{ display: flex; flex-direction: column; gap:5vh; align-items: center; justify-content: center;}
+.text{}
+.parametros{}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="js/alerta.js"></script>
+</head>
+<body>
+    <h1>Ecuaciones Diferenciales Lineales Homogéneas con coeficientes constantes</h1>
+    <p>Se refieren a las ecuaciones de la forma: <span class="formula">ay'' + by' + cy = 0</span></p>
+    <p>Donde a, b y c son constantes</p>
+
+    <h2>1. La Ecuación Característica</h2>
+    <p>Para resolverlas, sustituimos las derivadas de y = e^(rx) por una variable <b>r</b>, obteniendo una ecuación cuadrática:</p>
+    <code>ar² + br + c = 0</code>
+
+    <h2>2. Tres Casos de Solución</h2>
+    <p>Dependiendo del resultado de la ecuación cuadrática, la solución general varía:</p>
+    
+    <ul>
+        <li><b>Caso 1: Raíces Reales Distintas (r₁ ≠ r₂)</b><br>
+            La solución es: <code>y = C₁e^(r₁x) + C₂e^(r₂x)</code>
+        </li>
+        <li><b>Caso 2: Raíces Reales Iguales (r₁ = r₂)</b><br>
+            La solución es: <code>y = C₁e^(rx) + C₂xe^(rx)</code>
+        </li>
+        <li><b>Caso 3: Raíces Complejas (α ± iβ)</b><br>
+            La solución es: <code>y = e^(αx) [C₁ cos(βx) + C₂ sin(βx)]</code>
+        </li>
+    </ul>
+    <div class="controls">
+        <a href="EcuDifSegOrdHom.html"  name="regresar">Regresar</a>
+    </div>
+
+<div id="resultado" class="oculto"></div>
+<script src="EcDifSeg.js"></script>
+</body>
+</html>

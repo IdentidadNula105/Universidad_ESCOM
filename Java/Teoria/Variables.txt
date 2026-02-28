@@ -1,0 +1,37 @@
+Las variables son espacios de memoria en donde se almacena un valor con un tipo de dato determinado.
+-> <tipo de dato> <nombre> = <valor>
+
+Tipos de datos primitivos
+No almacena NULL
+
+Enteros:
+- byte: 8 bits / -128 a 127
+- short: 16 bits / -32,768 a 2,147,483,647
+- long: 64 bits / -9,233,372,036,854,775,808 a 9,233,372,036,854,775,807
+- int: 32 bits / -2,147,483,648 a 2,147,483,647
+
+Reales o decimales:
+- double: 64 bits / 4.9e-324 a 1.8e+308
+- float: 32 bits / 1.4e-045 a 3.4e+038 <- se recomienda!
+ Nota: para declarar e inicializar variables tipo float se hace de la siguiente forma 
+	-> float h=3.14f o float h=(float)3.14
+
+Caracter:
+- char: 16 bits
+	-> char a='a'
+
+Booleano:
+- boolean: true / false
+
+
+Tipos de datos no primitivos
+Pueden almacenar NULL y tienen métodos, lo que implica que estos tipos de datos son objetos.
+
+Cadena:
+ -String: puede almacenar una cadena de texto
+	->String <nombre> = "<cadena>"
+
+
+Constantes
+Son variables que no cambian su contenido a lo largo de la vida util del programa.
+-> final <tipo de dato> <nombre> = <valor>

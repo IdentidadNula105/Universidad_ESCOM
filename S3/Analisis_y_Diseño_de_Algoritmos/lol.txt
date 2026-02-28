@@ -1,0 +1,25 @@
+void MergeSort(int *array, int inc, int fin){
+    if(inc == fin == 0) return;
+    int nright, nleft, *aryleft, *aryright;
+    
+    nleft=n/2;
+    nright=n - nleft;
+    
+    aryleft = copyArray(array, 0, nleft - 1);
+    aryright = copyArray(array, nleft, n - 1);
+    
+    MergeSort(aryleft, nleft);
+    MergeSort(aryright, nright);
+    
+    for(int i=0, j=0, k=0; i<n; i++){
+        if(j<nleft && (k >= nright || aryleft[j] < aryright[k])){
+            array[i] = aryleft[j];
+            j++;
+        } else {
+            array[i] = aryright[k];
+            k++;
+        }
+    }
+    free(aryleft);
+    free(aryright);
+}

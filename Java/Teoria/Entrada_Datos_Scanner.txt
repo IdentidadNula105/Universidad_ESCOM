@@ -1,0 +1,26 @@
+En java, para poder recibir datos del usuario a traves del teclado (consola) se usa la clase Scanner. Para usarla se debe de importar la librería java.util.
+
+Importación de la librería:
+-> import java.util.Scanner
+
+Instanciar la clase Scanner:
+-> Scanner <nombre> = new Scanner(System.in);
+
+Recibir dato:
+-> <tipo de dato> <nombre> = <nombre objeto scanner>.<tipo de entrada>();
+
+Tipos de entrada:
+
+- nextBoolean(): lee un booleano
+- nextByte(): lee un byte
+- nextDouble(): lee un double	
+- nextFloat(): lee un float
+- nextInt(): lee un int
+- nextLine(): lee una cadena hasta que encuentre un salto de linea
+- next(): lee una cadena hasta que encuentre un espacio
+- next().charAt(numero): lee un char de una cadena del índice dado
+- nextLong(): lee un long
+- nextShort(): lee un short
+
+Nota: si quieres leer acentos, agrega en los parametros de la instancia el argumento "UTF-8"
+	->Scanner lec = new Scanner(System.in, "UTF-8")

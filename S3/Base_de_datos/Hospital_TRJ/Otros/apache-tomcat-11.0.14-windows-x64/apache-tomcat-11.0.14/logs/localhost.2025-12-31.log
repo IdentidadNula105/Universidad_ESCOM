@@ -1,0 +1,2 @@
+31-Dec-2025 00:15:09.180 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+31-Dec-2025 00:15:09.180 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()

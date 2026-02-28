@@ -1,0 +1,67 @@
+JOptionPane es una clase de la librería java.swing que se utiliza para mostrar ventanas emergentes simples al usuario. Su uso más común es para la entrada de datos. Todos los métodos de la clase son estáticos, por lo que no se requiere instanciar la clase.
+
+Importación de la librería:
+import javax.swing.JOptionPane
+
+showMessageDialog:
+Si quieres mostrar solamente una ventana emergente con información, usa el método showMessageDialog.
+- JOptionPane.showMessageDialog(null, "<cadena>")
+- JOptionPane.showMessageDialog(null, "<cadena>", "<titulo de la ventana>", int <tipo_mensaje>)
+
+showInputDialog:
+Retorna un String de lo que el usuario escriba dentro de la celda de la ventana emergente.
+- JOptionPane.showInputDialog(null, "<cadena>")
+- JOptionPane.showInputDialog(null, "<cadena>", "<titulo de la ventana>", int <tipo_mensaje>)
+
+showConfirmDialog:
+Muestra un mensaje con solo opciones como Si/No/Cancelar.
+- Si = 0
+- No = 1
+- Cancelar = 2
+- Cerrar ventana = -1
+Su dos formas principales son:
+- JOptionPane.showConfirmDialog(null, "<cadena>")
+- JOptionPane.showConfirmDialog(null, "<cadena>", "<titulo de la ventana>", int <tipo_opcion>, int <tipo_mensaje>)
+Tipos de opcion:
+| Constante                          | ¿Qué botones muestra? |
+| ---------------------------------- | --------------------- |
+| `JOptionPane.YES_NO_OPTION`        | Sí / No               |
+| `JOptionPane.YES_NO_CANCEL_OPTION` | Sí / No / Cancelar    |
+| `JOptionPane.OK_CANCEL_OPTION`     | Aceptar / Cancelar    |
+
+
+showOptionDialog:
+Permite mostrar ventanas mas personalizadas.
+int result = JOptionPane.showOptionDialog(
+    Component parentComponent, //null si no depende de otro componente
+    Object message, //El mensaje como cadena
+    String title, //Titulo de la ventana
+    int optionType, //que tipo de botón quieres que sean las opciones
+    int messageType,
+    Icon icon, //null si no quieres iconos
+    Object[] options, // un arreglo con las opciones que requieras, en el caso mas común es un arreglo de strings
+    Object initialValue //Con que opción se selecciona por defecto
+)
+Ejemplo:
+Object[] opciones = {"Azul", "Rojo", "Verde"};
+int eleccion = JOptionPane.showOptionDialog(null,
+    "Elige un color",
+    "Colores",
+    JOptionPane.DEFAULT_OPTION,
+    JOptionPane.QUESTION_MESSAGE,
+    null,
+    opciones,
+    opciones[0]
+);
+
+
+Existen los siguientes tipos de mensaje:
+| Constante                         | Significado            |
+| --------------------------------- | ---------------------- |
+| `JOptionPane.ERROR_MESSAGE`       | Mensaje de error       |
+| `JOptionPane.INFORMATION_MESSAGE` | Mensaje informativo    |
+| `JOptionPane.WARNING_MESSAGE`     | Mensaje de advertencia |
+| `JOptionPane.QUESTION_MESSAGE`    | Mensaje de pregunta    |
+| `JOptionPane.PLAIN_MESSAGE`       | Mensaje sin ícono      |
+
+

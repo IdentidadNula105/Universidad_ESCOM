@@ -1,0 +1,7 @@
+String a numero:
+- int: Integer.parseInt(<cadena_num>)
+- double: Double.parseDouble(<cadena_num>)
+- float: Float.parseFloat(<cadena_num>)
+- long: Long.parseLong(<cadena_num>)
+
+Nota: usa try-catch para validar si la cadena contiene solamente un numero

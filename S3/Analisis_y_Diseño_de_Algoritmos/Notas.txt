@@ -1,0 +1,5 @@
+1. Generacion de numeros aleatorios entre [a, b]
+    -Importa la libreria <time.h>
+    -Primero ejecuta srand(time(0))
+    -Si solo son numeros positivos, sigue la formula: a + rand() % (b - a + 1)
+    -Si es un intervalo simetrico de negativo a positivo [-a, a], usa: (rand() % (a + 1))*(rand()%2?-1:1)

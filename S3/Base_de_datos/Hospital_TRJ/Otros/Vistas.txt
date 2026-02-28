@@ -1,0 +1,32 @@
+Vistas de Paciente:
+- (Back): falta implementar la creación e inserción de la linea de pago; validar que si la fecha de pago ya esta vencida cambiar el estatus de la cita a 'Cancelada Falta de pago' (e insertar en AMBAS bitacoras) y por ultimo agregar una inserción en la BitacoraCita cuando se cree una nueva cita.
+- Historial médico: una pagina que muestre los datos del Paciente (Nombre completo, edad, sexo, alergias, Tipo de sangre, peso, estatura, padecimientos previos, los cuales provendrán de las recetas generadas por los doctores que hayan tenido cita con el paciente)
+
+Vistas de Doctor:
+- Gestion citas: debe de aparecer recuadros con el nombre completo, edad y sexo de los pacientes que tengan una cita con el doctor, con el estatus de 'Pagada pendiente por atender' o 'Cancelada Doctor'. Tambien debe de aparecer un botón de 'Cancelar' que solo cambia el estatus a 'Cancelada Doctor' (debe de aparecer un recuadro de confirmacion), el botón estará deshabilitado si la cita tiene el estatus 'Cancelada doctor' o  si hay algún registro en la tabla BitacoraCita con ese folio y con un estatus 'Cancelada Doctor'.
+- Historial de pacientes: los mismos recuadros de arriba, exceptuando el folio de cita y el botón de cancelar. Aqui aparecen todos los pacientes que hayan tenido una cita con el estatus de 'Atendida' o 'No acudio'. Los datos son los que indica el pdf pag 3.
+- Generación de recetas: Aparecera un formulario con los siguientes campos: Diagnositco, Medicamento, Frecuencia, Via de administración y una indicación (opcional), cada campo es de tipo texto. Estos campos son por cada medicamento que se quiera agregar. Por ultimo debe de agregar un campo Folio cita, el cual en el back debe de validar: que no exista una receta para esa cita; que la cita no tenga el estatus 'Atendida', 'Cancelada' o 'No acudio', que obviamente exista una cita con ese folio y que la hora corresponda al horario establecido por la cita.  
+- Historial de recetas: aparecen los datos de la recetas que el doctor haya generado, incluyendo el folio de cita.
+
+ Vistas de Recepcionista: 
+- Registro de empleado: se registra al nuevo empleado con los datos de un usuario, incluyendo los datos para un empleado (RFC, NSS, salario, fecha de contratación, turno, tipo de contrato). Después, se debe insertar su horario (falta definir bien). Luego debe de registrar el tipo de empleado (Doctor, recepcionista), el cual decidirá si en el siguiente formulario se pregunte por: 
+  - Si es doctor, su cedula, instituicion de proveniencia, especialidad y consultorio
+  - Si es recepcionista, solamente el numero de recepción
+- Gestion de empleados: aparecerán todos los empleados de la base de datos que esten activos, mostrando los datos correspondientes tanto de doctor como de recepcionista. Tambien debe de aparecer un botón que dar de baja, que cambiara el estatus del empleado a 0.
+- Gestion de solicitudes de cancelación: deben de aparecer todas las citas que tengan como estatus 'Cancelada Doctor', teniendo dos botones: confirmar cancelación (cambiar estatus a 'Cancelada Doctor Confirmada') y denegar cancelación (regresar al estatus 'Pagada pendiente por atender').
+- Farmacia: deben de mostrarse todos los medicamentos con stock de la bd, asi como un botón que rediriga a un formulario para registrar un nuevo medicamento. El formulario de registro debe de tener los mismos datos que el medicamento.
+- Cobro de medicamentos/servicios: un formulario para cobrar medicamentos como servicios, este formulario descontará el stock de un medicamento si es que se va a comprar. El formulario podrá agregar tantos medicamentos como servicios se desee, al final se hara una suma de todo y se generera un preticket, una vez 'pagado', se guardará los datos del ticket en la bd.
+
+Vistas de Administrador:
+- El administrador tendrá acceso al modulo de registro de empleados, gestion de empleados y la farmacia de la recepcionista. También podrá visualizar las bitácoras, nada más.
+
+Funcionamiento de cancelación de citas y las bitacoras: 
+- Si el paciente cancela una cita, esta cambiara su estatus a 'Cancelada Paciente', se 'aplica' las políticas de cancelación y se harán dos inserciones: en BitacoraCitas con Detall_mov con 'Cancelada por paciente' y en BitacoraEstatusCita, asignando la política de cancelación que corresponde.
+- Si el doctor cancela, esta cambiara su estatus a 'Cancelada doctor' y se guarda el cambio en BitacoraCita con Detall_mov con 'Cancelada por doctor en espera de confirmación'. Dependiendo de lo que decida la recepcionista, ocurrirán dos cosas:
+Si la recepcionista confirma el cambio, se guarda otro registro en BitacoraCita con Detall_mov con 'Cancelada por doctor confirmada' y se guarda un registro en BitacoraEstatusCita, asignando la politica de cancelación que corresponde.
+Si la recepcionista deniega la cancelación, se guarda un registro en BitacoraCita con Detall_mov con 'Cancelada por doctor denegada' y se cambia el estatus de la cita a 'Pagada pendiente por atender'.
+Cabe aclarar que en BitacoraCita, lo que se guarda en utc_id es el estatus nuevo que adquirirá la cita, no el anterior.
+
+Pendientes:
+TERMINAR LA LOGICA DE LOS CONSULTORIOS
+TERMINAR TU TRABAJO(RECUERDA QUE LO TUYO INCLUYE TAMBIEN ACTUALIZAR CONSULTORIOS, DELIMITAR NUMERO DE RECEPCIONES, ESO, revisar la forma en la que victor llamo al servlet)

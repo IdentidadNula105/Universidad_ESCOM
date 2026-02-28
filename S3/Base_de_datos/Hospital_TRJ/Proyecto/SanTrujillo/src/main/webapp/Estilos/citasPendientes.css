@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(300deg, hsl(217, 96%, 81%) 0%, #c2e9fb 100%);
+    font-family: "Inter", sans-serif;
+}
+
+header{
+    display: flex;
+    margin: 2rem 4rem 0 4rem;
+}
+
+img, a{
+    height: 2rem;
+    margin-right: 1rem;
+    transition: transform 0.3s ease;
+}
+
+header > a:hover{
+    transform: translateX(-5px);
+}
+
+h3{
+    font-size: x-large;
+    color: #3868ba;
+}
+
+.container{
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin: 4rem;
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 2rem 0 2rem 3.5rem;
+}
+
+.izq{
+    grid-column: 1/5;
+}
+
+.der{
+    grid-column: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding-left: 2rem;
+}
+
+.btn {
+    cursor: pointer;
+    padding: 8px 28px;
+    font-family: "Inter", sans-serif;
+    width: 9rem;
+    height: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn_pagar {
+    margin: 0 1rem;
+    background-color: #6089D0;
+    font-size: large;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 34px;
+    border: none;
+    display: flex;
+    align-items: center;
+    max-height: 3rem;
+    position: relative;
+    top: 0.3rem;
+}
+
+.btn_pagar:hover {
+    background-color: #5d80be;
+}
+
+.btn_pagado {
+    margin: 0 1rem;
+    background-color: #EDEDED;
+    color: black;
+    border-radius: 5px;
+    padding: 10px 34px;
+    border: none;
+    display: flex;
+    align-items: center;
+    max-height: 3rem;
+    position: relative;
+    top: 0.3rem;
+    cursor: default;
+}
+
+
+.btn_cancelar {
+    margin: 0 1rem;
+    border: 2px solid #3751FE;
+    color: #3751FE;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    max-height: 3rem;
+    position: relative;
+    top: 0.3rem;
+}
+
+.btn_cancelar:hover {
+    background-color: rgb(238, 238, 238);
+}
+
+strong{
+    font-size: larger;
+    margin-right: 0.5rem;
+}
+
+.p1{
+    margin-bottom: 2rem;
+}
+
+a{
+    text-decoration: none;
+}

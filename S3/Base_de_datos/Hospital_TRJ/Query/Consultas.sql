@@ -1,0 +1,67 @@
+SELECT * FROM TipoUsuario
+SELECT * FROM USUARIO where id_tpu=3
+SELECT * FROM USUARIO where id_usu=23
+--13, 23 NO DAR DE BAJA, DOC
+--59, 69, SI DAR DE BAJA, DOC
+-- 9, 19, SI DAR DE BAJA, REC
+
+SELECT * FROM PACIENTE
+SELECT * FROM DOMICILIO
+SELECT * FROM EstadoCivil
+SELECT * FROM CITA
+SELECT * FROM Pago
+
+SELECT * FROM Consultorio
+SELECT * FROM ESPECIALIDAD
+
+SELECT * FROM EMPLEADO
+SELECT * FROM TipoContrato
+SELECT * FROM PUESTO
+
+SELECT * FROM SERVICIO
+SELECT * FROM Padecimiento
+SELECT * FROM Horario
+SELECT * FROM Emp_Hor
+SELECT * FROM PACIENTE
+SELECT * FROM DOCTOR
+
+SELECT * FROM TipoSangre
+SELECT * FROM Medicamento
+SELECT * FROM TipoMedicamento
+SELECT * FROM Recepcionista
+SELECT * FROM PoliticaCan
+SELECT * FROM EstatusCita
+SELECT * FROM BitacoraCita
+SELECT * FROM BitacorastatusCita
+SELECT * FROM RECETA
+SELECT* FROM EstatusCita
+
+GRANT SELECT, INSERT, UPDATE, DELETE ON DATABASE::HospitalTrujillo TO SQLTRUJILLO;
+
+ALTER TABLE doctor ADD CONSTRAINT uq_ced UNIQUE (Cedula);
+
+ALTER TABLE Cita ADD CONSTRAINT DF_hOLA DEFAULT 0 for id_utc
+
+ALTER TABLE doctor ALTER COLUMN Cedula VARCHAR(8) NOT NULL
+
+ALTER TABLE doctor DROP CONSTRAINT uq_cedula
+
+ALTER TABLE Domicilio ADD DEFAULT 'S/N' FOR No_int;
+
+DELETE FROM Consultorio DBCC CHECKIDENT ('Consultorio', RESEED, -1)
+
+SELECT CONVERT(VARCHAR, H.Hora_inicio, 120) FROM HORARIO as H
+
+SELECT U.id_usu, E.id_emp, PU.Nombrepue, TU.Tipo_usuario FROM EMPLEADO AS E INNER JOIN USUARIO AS U ON E.id_usu=U.id_usu INNER JOIN TIPOUSUARIO AS TU ON U.id_tpu=TU.id_tpu INNER JOIN PUESTO AS PU ON PU.id_pue=E.id_pue
+
+SELECT U.id_usu FROM USUARIO AS U INNER JOIN EMPLEADO AS E ON U.id_usu=E.id_usu WHERE E.Estatus_emp=1 AND U.id_usu=0
+
+UPDATE USUARIO SET Email = 'wendyxon@gmail.com' where id_usu=65
+UPDATE EMPLEADO SET Estatus_emp=1 where id_emp=59
+UPDATE CONSULTORIO SET Disponibilidad_cons=0 where id_cons=(SELECT D.id_cons FROM Doctor AS D INNER JOIN EMPLEADO AS E ON E.id_emp=D.id_emp where E.id_emp=59)
+UPDATE EMPLEADO SET NSS='64210699795' WHERE id_emp=n
+UPDATE PUESTO SET Nombrepue='Doctor' where id_pue=2
+
+UPDATE Consultorio SET Disponibilidad_cons=1 where id_cons=14
+
+

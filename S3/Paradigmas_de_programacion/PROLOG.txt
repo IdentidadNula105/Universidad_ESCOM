@@ -1,0 +1,4 @@
+agregarf(L, X, R) :- append(L, [X], R).
+
+permutacion1([X], [X]).
+permutacion1(L, [X|R1]) :- select(X, L, R), permutacion1(R, R1).
