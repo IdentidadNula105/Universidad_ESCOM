@@ -18,6 +18,7 @@ void Subsecuencias(char* cadena); //max12
 char* truncarCadena(char* cadena, int n);
 void limpiarBuffer();
 char *RecuperarCadArch(int n);
+int ValidarArch();
 
 int main(){
     char *cadena, *cad2;
@@ -35,9 +36,14 @@ int main(){
         else
             max = MAX;
 
-        printf("Desea escoger de las cadenas guardadas? n>0:Si | n<0:No\n");
-        scanf("%d", &opcad);
-        limpiarBuffer();
+        
+
+        if(!ValidarArch()) opcad = -1;
+        else{
+            printf("Desea escoger de las cadenas guardadas? n>0:Si | n<0:No\n");
+            scanf("%d", &opcad);
+            limpiarBuffer();
+        }
 
         if(opcad<0){
             printf("Ingrese su cadena1 (maximo %d caracteres): \n", max);
@@ -253,11 +259,12 @@ char *RecuperarCadArch(int n){
 }
 
 int ValidarArch(){
-    int band = 1;
+    int band = 1, tam = MAX*200;
     FILE *archivo = fopen("resultado.txt", "r");
-    int tam = MAX*200;
     char* buffer = malloc(tam);
-    if(archivo && fgets(buffer, tam, archivo)) band = 0;
+    if(!archivo) band = 0;
+
+    if(!fgets(buffer, tam, archivo)) band = 0; 
     fclose(archivo);
     return band;
 }

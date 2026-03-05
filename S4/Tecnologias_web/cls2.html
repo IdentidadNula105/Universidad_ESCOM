@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Diaz Amaro Josue Ramses">
+    <title>Tablas</title>
+    <style>
+        .tablaAlum{
+            width: 60%;
+            margin: auto;
+            background-color: rgb(254, 254, 254);
+            padding: 15px;
+            border-radius: 7px;
+            border: 1px solid black;
+        }
+        table{
+            width: 100%;
+            padding: 8px;
+        }
+        th, td{
+            border: 1px dotted black;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th{
+            background-color: rgb(52, 90, 228);
+            color: white;
+        }
+        .impar{
+            background-color: rgb(58, 164, 234);
+        }
+        .par{
+            background-color: rgb(77, 111, 245);
+        }
+        h2{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!--
+    colspan y rowspan son ATRIBUTOS
+    -->
+    <div class="tablaAlum">
+        <h2>Lista de Estudiantes</h2>
+        <table>
+            <tr>
+                <th rowspan="5">Elementos</th>
+                <th>Etiqueta</th>
+                <th>Descripcion</th>
+            </tr>
+            <tr>
+                <td class="impar">20</td>
+                <td class="impar">Matemáticas</td>
+            </tr>
+            <tr>
+                <td class="par">19</td>
+                <td class="par">Español</td>
+            </tr>
+            <tr>
+                <td>19</td>
+                <td>Español</td>
+            </tr>
+            <tr>
+                <td>19</td>
+                <td>Español</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
