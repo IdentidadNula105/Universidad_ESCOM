@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Diaz Amaro Josue Ramses">
+    <title>Clase 3</title>
+    <style>
+        fieldset{
+            margin: auto;
+            width: 20%;
+        }
+        .boton{
+            margin: auto;
+            width: 20%;
+            background-color: brown;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="margin: auto; width: 20%;">Formularios</h1>
+    <!--
+    get: solo permite 256 caracteres y muestra la info enviada
+    post: no tiene limite y no muestra la info enviada
+    -->
+    <!--Agrupa los elementos del form. 
+    El atributo action recibe la ruta del archivo que procesa la informacion. 
+    El metodo especifica como se envia la info. 
+    Enctype: -->
+    <!--
+    <input>: datos de entrada. type= text, number(solo letras y e), email, tel(en otros dispositivos, como telefono, se activa el teclado numerico), time, date, ange, hidden, color, image, password, checkout, url, radio(solo puede seleccionar uno), file, button, submit, reset(borra los datos del el formulario)
+    Atributos:
+    placeholder: una especificacion.
+    required(solo): que es obligatorio.
+    min y max: para tipo numero, define el rango.
+    pattern: expresiones regulares.
+    
+    <textarea>: Para insertar multiples de lineas de texto.  Atributosrows y col.
+    <select>: Lista de opciones. Las opciones se definen como <opcion></opcion>
+    <button>(especificar el tipo de boton):boton. type=submit, reset, button.
+    <fieldset>: agrupas (literalmente) los elementos del form.
+    <leyend>: Nombre del formulario??.
+    -->
+    <!--
+    Puedes meter el input dentro del label o no. El name es importante para los formularios.
+    -->
+    <!--
+    Hay atributos globales que puede tener la mayoria de las etiquetas
+        pattern: expresiones regulares
+        required: que sea un campo obligatorio
+        novalidate
+        disabled: el campo se pone en gris y no se puede interactuar con ello
+        placeholder: un texto de ejemplo dentro del campo
+        autofocus
+        autocomplete: on/off, indica al navegador si puede dejar el autocompletado o no
+    -->
+    <br>
+    <form name="xd" method="delete" action="cls3.2.html" id="form" class="form1">
+        <fieldset style="border-radius: 7px;">
+        <legend>Datos Personales</legend>
+        <label for="nombre">Nombre:</label><!--Texto/titulo del campo siguiente. Hace un match con el elemento del form. Igual que el id del elemento form-->
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre(s)" required><br>
+        <label for="apepat">Apellido paterno:</label>
+        <input type="text" id="apepat" name="apepat" placeholder="Apellidos"><br>
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com"><br>
+        <label for="genero">Género:</label><br>
+        <input type="radio" id="genero" name="genero">Hombre
+        <input type="radio" id="genero" name="genero">Mujer
+        <input type="radio" id="genero" name="gener">Otro
+        <br>
+        <label for="tel">Teléfono:</label>
+        <input type="tel" id="tel" name="tel" placeholder="55555555" pattern="[0-9]"><br>
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" placeholder="18" min="18" max="30"><br>
+        <label for="sem">¿Semestre que cursas?</label>
+        <select id="sem" name="sem">
+            <option value="" disabled selected>Seleccione una opcion</option>
+            <option value="primer">1er. semestre</option>
+            <option value="2">2do. semestre</option>
+            <option value="3">3er. semestre</option>
+            <option value="4">4to. semestre</option>
+            <option value="5">5to. semestre</option>
+        </select><br>
+        <label for="fchnac">Fecha de nacimiento:</label>
+        <input type="date" id="fchnac" name="fchnac"><br>
+        <label for="xd">Checkbox:</label>
+        <input type="checkbox" name="ua1" value="xd" checked>Xd<!--el checked lo selecciona por default-->
+        <input type="checkbox" name="ua2" value="xd2">xd2
+        <input type="checkbox" name="ua3" value="xd3">xd3<br>
+        <label for="Comentario"> Comentarios:</label><br>
+        <textarea rows="6" cols="45"></textarea><br>
+    </fieldset>
+    <div class="boton">
+        <input type="submit" value="Enviar" id="subir" name="subir">
+        <button type="reset">Limpiar</button>
+        <!--
+        el boton se usa normalmente con js
+        -->
+    </div>
+    </form>
+    
+</body>
+</html>

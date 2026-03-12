@@ -24,3 +24,5 @@ Tipos de entrada:
 
 Nota: si quieres leer acentos, agrega en los parametros de la instancia el argumento "UTF-8"
 	->Scanner lec = new Scanner(System.in, "UTF-8")
+Por último, para limpiar el scanner debes de colocar la siguiente instrucción:
+	-> <nombre>.nextLine();

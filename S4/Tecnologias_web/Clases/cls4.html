@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<!--Revisa la parte de botones-->
+<html lang="es">
+    <head>
+        <meta name="Author" content="Diaz Amaro Josue Ramses">
+        <meta charset="UTF-8">
+        <title>Clase 3</title>
+        <style>
+            form{
+                margin: auto;
+                width: 35%;
+            }
+            .boton,h1{
+                margin: auto;
+                width: 35%;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Registro de Estudiante</h1>
+        <form action="../P3/resultados.html" autocomplete="off" name="formulario" id="formulario" method="get">
+            <fieldset>
+                <legend>Datos personales</legend>
+                <label for="boleta">Boleta</label>
+                <input type="text" name="boleta" id="boleta" pattern="[0-9]{10}" maxlength="10" title="La boleta debe contener exactamente 10 dígitos" required ><br>
+                <label for="nombre">Nombre</label>   
+                <input type="text" name="nombre" id="nombre" minlength="2" required><br>   
+                <label for="appat">Apellido paterno</label>
+                <input type="text" name="appat" id="appat" minlength="2" required><br>
+                <label for="apmat">Apellido materno</label>
+                <input type="text" name="apmat" id="apmat" minlength="2" required><br>
+
+                <label for="fechanac">Fecha de nacimiento</label>
+                <input type="date" name="fechanac" id="fechanac" required><br>
+
+                <label for="genero">Género: </label>
+
+                <input type="radio" name="genero" id="Masculino" value="Masculino" required>
+                <label for="Masculino">Masculino</label>
+
+                <input type="radio" name="genero" id="Femenino" value="Femenino">
+                <label for="Femenino">Femenino</label>
+
+                <input type="radio" name="genero" id="Otro" value="Otro">
+                <label for="Otro">Otro</label>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Contacto</legend>
+
+                <label for="calle">Calle y número:</label>
+                <input type="text" id="calle" name="calle" required><br>
+
+                <label for="alcaldia">Alcaldía:</label>
+                <select name="alcaldia" id="alcaldia" required>
+                    <option value="0" disabled selected>Seleccione una opción</option>
+                    <option value="1">Álvaro Obregón</option>
+                    <option value="2">Azcapotzalco</option>
+                    <option value="3">Benito Juárez</option>
+                    <option value="4">Coyoacán</option>
+                    <option value="5">Cuajimalpa</option>
+                    <option value="6">Cuauhtémoc</option>
+                    <option value="7">Gustavo A. Madero</option>
+                    <option value="8">Iztacalco</option>
+                    <option value="9">Iztapalapa</option>
+                    <option value="10">La Magdalena Contreras</option>
+                    <option value="11">Miguel Hidalgo</option>
+                    <option value="12">Milpa Alta</option>
+                    <option value="13">Tláhuac</option>
+                    <option value="14">Tlalpan</option>
+                    <option value="15">Venustiano Carranza</option>
+                    <option value="16">Xochimilco</option>
+                </select>
+                <br>
+
+                <label for="cp">Código Postal:</label>
+                <input type="text" pattern="[0-9]{0,5}" maxlength="5" id="cp" name="cp" title="Código postal debe contener solo números y un máximo de 5 dígitos" required><br>
+                
+
+                <label for="tel">Teléfono o celular:</label>
+                <input type="tel" id="tel" name="tel" maxlength="10" pattern="[0-9]{0,10}"  title="El teléfono debe contener solo números y un máximo de 10 dígitos" required><br>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required><br>
+
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Procedencia</legend>
+                <label for="escuela_pro">Escuela de procedencia:</label>
+                <select id="escuela_pro" name="escuela_pro" required>
+                    <option value="0" disabled selected>Seleccione una opción</option>
+                    <option value="1">CECyT # 1 “Gonzalo Vázquez Vela”</option>
+                    <option value="2">CECyT # 2 “Miguel Bernard Perales”</option>
+                    <option value="3">CECyT # 3 “Estanislao Ramírez Ruiz”</option>
+                    <option value="4">CECyT # 4 “Lázaro Cárdenas”</option>
+                    <option value="5">CECyT # 5 “Benito Juárez García”</option>
+                    <option value="6">CECyT # 6 “Miguel Othón de Mendizábal”</option>
+                    <option value="7">CECyT # 7 “Cuauhtémoc”</option>
+                    <option value="8">CECyT # 8 “Narciso Bassols García”</option>
+                    <option value="9">CECyT # 9 “Juan de Dios Bátiz Paredes”</option>
+                    <option value="10">CECyT # 10 “Carlos Vallejo Márquez”</option>
+                    <option value="11">CECyT # 11 “Wilfrido Massieu Pérez”</option>
+                    <option value="12">CECyT # 12 “José María Morelos y Pavón”</option>
+                    <option value="13">CECyT # 13 “Ricardo Flores Magón”</option>
+                    <option value="14">CECyT # 14 “Luis Enrique Erro Soler”</option>
+                    <option value="15">CECyT # 15 “Diódoro Antúnez Echegaray”</option>
+                    <option value="16">CECyT # 16 “Hidalgo”</option>
+                    <option value="17">CECyT # 17 “León, Guanajuato”</option>
+                    <option value="18">CECyT # 18 “Zacatecas”</option>
+                    <option value="19">CECyT # 19 “Leona Vicario”</option>
+                    <option value="20">CECyT # 20 “Nuevas Tecnologías” </option>
+                    <option value="21">Centro de Estudios Tecnológicos 1 "Walter Cross Buchanan"</option>
+                    <option value="22">Otra</option>
+                </select><br>
+                <label for="entidad_pro">Entidad Federativa de Procedencia:</label>
+                <select name="entidad_pro" id="entidad_pro" required>
+                    <option value="0" disabled selected>Seleccione una opción</option>
+                    <option value="1">Aguascalientes</option>
+                    <option value="2">Baja California</option>
+                    <option value="3">Baja California Sur</option>
+                    <option value="4">Campeche</option>
+                    <option value="5">Chiapas</option>
+                    <option value="6">Chihuahua</option>
+                    <option value="7">Ciudad de México</option>
+                    <option value="8">Coahuila de Zaragoza</option>
+                    <option value="9">Colima</option>
+                    <option value="10">Durango</option>
+                    <option value="11">Estado de México</option>
+                    <option value="12">Guanajuato</option>
+                    <option value="13">Guerrero</option>
+                    <option value="14">Hidalgo</option>
+                    <option value="15">Jalisco</option>
+                    <option value="15">Michoacán de Ocampo</option>
+                    <option value="16">Morelos</option>
+                    <option value="17">Nayarit</option>
+                    <option value="18">Nuevo León</option>
+                    <option value="19">Oaxaca</option>
+                    <option value="20">Puebla</option>
+                    <option value="21">Querétaro</option>
+                    <option value="22">Quintana Roo</option>
+                    <option value="23">San Luis Potosí</option>
+                    <option value="24">Sinaloa</option>
+                    <option value="25">Sonora</option>
+                    <option value="26">Tabasco</option>
+                    <option value="27">Tamaulipas</option>
+                    <option value="28">Tlaxcala</option>
+                    <option value="29">Veracruz de Ignacio de la Llave</option>
+                    <option value="30">Yucatán</option>
+                    <option value="31">Zacatecas</option>
+                </select><br>
+                <label for="nom_escuela">Nombre de la escuela:</label>
+                <input type="text" id="nom_escuela" name="nom_escuela" placeholder="Escuela Superior de Cómputo" autocomplete="off" ><br>
+                <label for="promedio">Promedio:</label>
+                <input type="number" id="promedio" name="promedio" step="0.01" min="6.0" max="10.0" placeholder="9.5" autocapitalize="off" required><br>
+                <label for="escomio">Escom fue tu:</label>
+                <input type="checkbox"  name="prim" value="1"><sub>1</sub>era. opción
+                <input type="checkbox" name="seg" value="2"><sub>2</sub>da. opción
+                <input type="checkbox" name="ter" value="3"><sub>3</sub>ra. opción
+                <input type="checkbox" name="cuar" value="4"><sub>4</sub>ta. opción
+            </fieldset>
+            <div class="boton">  
+                <!--<button onclick="mensaje()">Enviar</button>-->
+                <input type="submit" value="Enviar" id="subir" name="subir">
+                <button type="reset">Limpiar</button>
+                <!--
+                con el onclick, no es necesario el action del form
+                -->
+            </div>
+        </form>
+        <!--En archivo aparte
+        <script src=""></script>
+        -->
+        <script>
+            /*
+            function mensaje(){
+                alert("Datos enviados");
+            }
+            */
+            
+            const formulario = document.getElementById("formulario");
+            formulario.addEventListener("submit",
+            function(event){
+                event.preventDefault();//Parar el flujo del envio del formulario
+                if(formulario.checkValidity()){
+                    console.log("Formulario válido");
+                } else {
+                    formulario.report
+                }
+            }
+
+            ); 
+        </script>
+    </body>
+</html>

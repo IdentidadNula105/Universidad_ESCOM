@@ -1,12 +1,10 @@
 #include <windows.h>
 #include <tchar.h>
-#include <strsafe.h>
 #pragma comment(lib, "User32.lib")
 
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-
 //DAJR 28/02/2026
 //Porgrama que por medio de llamdas al sistema, cambia los permisos de un archivo seleccionado por el usuario dentro del directorio
 struct nodo{
@@ -26,8 +24,7 @@ int cambiarPermiso(int idarch, int per, Nodo* lst);
 
 int main(int argc, TCHAR* argv[]){
     int opcion, nsubDir=0,i, permiso;
-    char* com ="\\*"; 
-    char* nombrerut;
+    char* com ="\\*", *nombrerut, *buffer;
     Nodo* lst = NULL;
     WIN32_FIND_DATA findFileData;
     HANDLE hFind;
@@ -46,7 +43,6 @@ int main(int argc, TCHAR* argv[]){
     } else {
         hFind = FindFirstFile(".\\*", &findFileData);
     }
-    
     do {
         if(nsubDir>1){
             nombrerut = malloc(PATH_MAX);
@@ -56,6 +52,12 @@ int main(int argc, TCHAR* argv[]){
         nsubDir++;
     } while (FindNextFile(hFind, &findFileData)); 
     nsubDir-=2;//hay dos directorios como '.' y '..', esos los omitimos
+
+    if(!nsubDir){
+        printf("No hay archivos en el directorio.\n");
+        return 0;
+    }
+
     do{
         i=1;
         printf("\nSelecione el archivo que desee modificar su acceso:\n");
@@ -76,24 +78,28 @@ int main(int argc, TCHAR* argv[]){
 
 int cambiarPermiso(int idarch, int per,  Nodo* lst){
     int tamdir = 1;
-    char comando[1024], *archdir;
+    char comando[1024],*nombreUsu;
     Nodo* p = lst;
     while(tamdir != idarch){
         p = p->sig;
         tamdir++;
     }
-    snprintf(comando,sizeof(comando), "icacls %s /t /remove:g %s: (R,X,W)", p->dato, getenv("USERNAME"));
-    system(comando);
     
+    snprintf(comando,sizeof(comando), "icacls \"%s\" /t /inheritance:d /remove \"%%username%%\"", p->dato);
+    system(comando);
+
     if(per==1){
-        snprintf(comando,sizeof(comando), "icacls %s /t /Grant Usuarios:R", p->dato);
+        snprintf(comando,sizeof(comando), "icacls \"%s\" /t /Grant:r  \"%%username%%\":R", p->dato);
     } else if(per==2){
-        snprintf(comando,sizeof(comando), "icacls %s /t /Grant Usuarios:(R,W)", p->dato);
+        snprintf(comando,sizeof(comando), "icacls \"%s\" /t /Grant:r \"%%username%%\":(R,W)", p->dato);
     } else if(per==3){
-        snprintf(comando,sizeof(comando), "icacls %s /t /Grant Usuarios:RX", p->dato);
+        snprintf(comando,sizeof(comando), "icacls \"%s\" /t /Grant:r \"%%username%%\":RX", p->dato);
     }else if(per==4){
-        snprintf(comando,sizeof(comando), "icacls %s /t /Grant Usuarios:(R,X,W)", p->dato);
+        snprintf(comando,sizeof(comando), "icacls \"%s\" /t /Grant:r \"%%username%%\":F", p->dato);
+    } else {
+
     }
+
     system(comando);
     return 1;
 }

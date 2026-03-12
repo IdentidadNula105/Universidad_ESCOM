@@ -1,12 +1,13 @@
 #include <unistd.h>
-#include <tchar.h>
-#include <strsafe.h>
+#include <dirent.h>
+#include <sys/stat.h>
 
 #include <stdio.h>
 #include <stdlib.h>
 
 //DAJR 28/02/2026
 //Porgrama que por medio de llamdas al sistema, cambia los permisos de un archivo seleccionado por el usuario dentro del directorio
+//NOTA: no funciona con subdirectorios, tendria que implementarse de forma recursiva (es decir, cambiar los archivos de un directorio y si hay otro, cambiar los archivos de ese ...)
 struct nodo{
     void* dato;
     struct nodo *sig;
@@ -50,6 +51,11 @@ int main(int argc, char* argv[]){
     if(nsubDir>1) lst = crearNodo((void*)entry->d_name, lst);
     nsubDir-=2;//hay dos directorios como '.' y '..', esos los omitimos
     
+    if(!nsubDir){
+        printf("No hay archivos en el directorio.\n");
+        return 0;
+    }
+
     do{
         i=1;
         printf("\nSelecione el archivo que desee modificar su acceso:\n");
@@ -68,9 +74,9 @@ int main(int argc, char* argv[]){
         permiso = 0666;
     else if(permiso==3)
         permiso = 0555;
-    else
+    else if(permiso==4)
         permiso = 0777;
-
+    
     cambiarPermiso(opcion, permiso, lst);
     
     closedir(dir);

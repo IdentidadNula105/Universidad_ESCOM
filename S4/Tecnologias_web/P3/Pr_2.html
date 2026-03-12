@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Equipo #N">
+        <title>Practica 2 Formularios</title>
+    </head>
+    <body>
+        <form action="">
+            <fieldset>
+                <legend>Datos Personales</legend>
+                <label for="no_bol">No. de boleta:</label>
+                <input type="text" id="no_bol" name="no_bol"><br>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre"><br>
+
+                <label for="a_Pat">Apellido Paterno:</label>
+                <input type="text" id="a_Pat" name="a_Pat"><br>
+
+                <label for="a_Mat">Apellido Materno:</label>
+                <input type="text" id="a_Mat" name="a_Mat"><br>
+
+                <label for="birth_date">Fecha de nacimiento:</label>
+                <input type="date" id="birth_date" name="birth_date">
+
+            </fieldset>
+            <fieldset>
+                <legend>Contacto</legend>
+
+                <label for="calle">Calle:</label>
+                <input type="text" id="calle" name="calle"><br>
+
+                <label for="num">Numero:</label>
+                <input type="text" id="num" name="num"><br>
+
+                <label for="alcaldia">Alcaldia:</label>
+                
+
+                <label for="cp">Codigo Postal:</label>
+                
+
+                <label for="tel">Telefono o celular:</label>
+                <input type="tel" id="tel" name="tel"><br>
+
+                <label for="email">Correo electronico:</label>
+                <input type="email" id="email" name="email"><br>
+
+            </fieldset>
+            <fieldset>
+                <legend>Procedencia</legend>
+                <label for="escuela_pro">Escuela de procedencia:</label>
+                <select id="escuela_pro" name="escuela_pro">
+                    <option value="0" disabled selected>Seleccione una opcion</option>
+                    <option value="1">CECyT # 1 “Gonzalo Vázquez Vela”</option>
+                    <option value="2">CECyT # 2 “Miguel Bernard Perales”</option>
+                    <option value="3">CECyT # 3 “Estanislao Ramírez Ruiz”</option>
+                    <option value="4">CECyT # 4 “Lázaro Cárdenas”</option>
+                    <option value="5">CECyT # 5 “Benito Juárez García”</option>
+                    <option value="6">CECyT # 6 “Miguel Othón de Mendizábal”</option>
+                    <option value="7">CECyT # 7 “Cuauhtémoc”</option>
+                    <option value="8">CECyT # 8 “Narciso Bassols García”</option>
+                    <option value="9">CECyT # 9 “Juan de Dios Bátiz Paredes”</option>
+                    <option value="10">CECyT # 10 “Carlos Vallejo Márquez”</option>
+                    <option value="11">CECyT # 11 “Wilfrido Massieu Pérez”</option>
+                    <option value="12">CECyT # 12 “José María Morelos y Pavón”</option>
+                    <option value="13">CECyT # 13 “Ricardo Flores Magón”</option>
+                    <option value="14">CECyT # 14 “Luis Enrique Erro Soler”</option>
+                    <option value="15">CECyT # 15 “Diódoro Antúnez Echegaray”</option>
+                    <option value="16">CECyT # 16 “Hidalgo”</option>
+                    <option value="17">CECyT # 17 “León, Guanajuato”</option>
+                    <option value="18">CECyT # 18 “Zacatecas”</option>
+                    <option value="19">CECyT # 19 “Leona Vicario”</option>
+                    <option value="20">CECyT # 20 “Nuevas Tecnologías” </option>
+                    <option value="21">Centro de Estudios Tecnológicos 1 "Walter Cross Buchanan"</option>
+                    <option value="22">Otra</option>
+                </select><br>
+                <label for="entidad_pro">Entidad Federativa de Procedencia:</label>
+                <select name="entidad_pro" id="entidad_pro">
+                    <option value="0" disabled selected>Seleccione una opcion</option>
+                    <option value="1">Aguascalientes</option>
+                    <option value="2">Baja California</option>
+                    <option value="3">Baja California Sur</option>
+                    <option value="4">Campeche</option>
+                    <option value="5">Chiapas</option>
+                    <option value="6">Chihuahua</option>
+                    <option value="7">Ciudad de México</option>
+                    <option value="8">Coahuila de Zaragoza</option>
+                    <option value="9">Colima</option>
+                    <option value="10">Durango</option>
+                    <option value="11">Estado de México</option>
+                    <option value="12">Guanajuato</option>
+                    <option value="13">Guerrero</option>
+                    <option value="14">Hidalgo</option>
+                    <option value="15">Jalisco</option>
+                    <option value="15">Michoacán de Ocampo</option>
+                    <option value="16">Morelos</option>
+                    <option value="17">Nayarit</option>
+                    <option value="18">Nuevo León</option>
+                    <option value="19">Oaxaca</option>
+                    <option value="20">Puebla</option>
+                    <option value="21">Querétaro</option>
+                    <option value="22">Quintana Roo</option>
+                    <option value="23">San Luis Potosí</option>
+                    <option value="24">Sinaloa</option>
+                    <option value="25">Sonora</option>
+                    <option value="26">Tabasco</option>
+                    <option value="27">Tamaulipas</option>
+                    <option value="28">Tlaxcala</option>
+                    <option value="29">Veracruz de Ignacio de la Llave</option>
+                    <option value="30">Yucatán</option>
+                    <option value="31">Zacatecas</option>
+                </select><br>
+                <label for="nom_escuela">Nombre de la escuela:</label>
+                <input type="text" id="nom_escuela" name="nom_escuela" placeholder="Escuela Superior de Cómputo" autocomplete="off"><br>
+                <label for="promedio">Promedio:</label>
+                <input type="number" id="promedio" name="promedio" step="0.01" min="6.0" max="10.0" placeholder="9.5" autocapitalize="off"><br>
+                <label for="escomio">Escom fue tu:</label>
+                <input type="checkbox"  name="prim" value="1"><sub>1</sub>era. opción
+                <input type="checkbox" name="seg" value="2"><sub>2</sub>da. opción
+                <input type="checkbox" name="ter" value="3"><sub>3</sub>ra. opción
+                <input type="checkbox" name="cuar" value="4"><sub>4</sub>ta. opción
+            </fieldset>
+        </form>
+    </body> 
+</html>
