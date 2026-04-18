@@ -1,0 +1,74 @@
+body{
+    background-color: rgb(255, 255, 255);
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 10vh;
+}
+
+h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+header{
+    /*background-color: rgb(255, 0, 0);*/
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+#logosep{
+    width: 15vw;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+   
+    flex-direction: row;
+    gap: 5vw;
+}
+
+nav a{
+
+    color: rgb(42, 1, 1);
+    border: none;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    gap:5vw;
+    font-size: 1.5vw;
+}
+
+section{
+    background-color: #721e45;
+}
+#identidad_poli, #ipn, #ElementosInst{
+    color: white;
+    h2{
+        text-align: center;
+        padding: 20px 0;
+    }
+    padding: 1%;
+}
+#letra_himno, #porra{
+    text-align: center;
+    font-style: italic;
+
+}
+
+#decalogo{
+    text-align: center;
+}
+
+#audio_himno{
+    display: block;
+    margin: 0 auto;
+}
+
+.estructuraarticulo{
+    display: flex;
+    flex-direction: row ;
+}

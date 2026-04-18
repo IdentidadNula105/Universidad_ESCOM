@@ -1,0 +1,11 @@
+Por si se te olvida la contraseña deL WSL:
+https://learn.microsoft.com/es-es/windows/wsl/setup/environment
+
+
+Abre cmd en windows y escribe estos comandos:
+wsl -u root
+passwd diaza
+
+y luego escribe la nueva contraseña, no se va a mostrar, asi que ten cuidado.
+
+Contraseña actual: hola

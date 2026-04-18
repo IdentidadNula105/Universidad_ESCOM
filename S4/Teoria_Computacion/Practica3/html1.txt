@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="es-es" dir="ltr">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/images/lilac/icono-lilac.png" sizes="any">
+<link rel="apple-touch-icon" href="/images/lilac/icono-lilac.png">
+<meta charset="utf-8">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ejemplos de dirección de correo electrónico empresariales">
+<meta name="twitter:description" content="Te mostramos los ejemplos de direcciones de correo electrónico más usado por las empresas y te explicamos como tener cuentas de email profesional.
+">
+<meta name="twitter:image" content="https://lilacstrategy.com/images/lilac/imagenes-IA/correo-electronico-ejemplos.jpg">
+<meta name="twitter:image:alt" content="Ejemplos de dirección de correo electrónico">
+<meta name="og:image:height" content="768">
+<meta name="og:image:width" content="1365">
+<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta property="og:url" content="https://lilacstrategy.com/blog/ejemplos-de-direccion-de-correo-electronico/">
+<meta property="og:site_name" content="Lilac Strategy">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ejemplos de dirección de correo electrónico empresariales">
+<meta property="og:description" content="Te mostramos los ejemplos de direcciones de correo electrónico más usado por las empresas y te explicamos como tener cuentas de email profesional.
+">
+<meta property="article:published_time" content="2023-10-03 09:49:13">
+<meta property="og:image" content="https://lilacstrategy.com/images/lilac/imagenes-IA/correo-electronico-ejemplos.jpg">
+<meta property="og:image:secure_url" content="https://lilacstrategy.com/images/lilac/imagenes-IA/correo-electronico-ejemplos.jpg">
+<meta property="og:image:alt" content="Ejemplos de dirección de correo electrónico">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="description" content="Te mostramos los ejemplos de direcciones de correo electrónico más usado por las empresas y te explicamos como tener cuentas de email profesional.
+">
+<meta name="generator" content="Joomla! - Open Source Content Management">
+<title>Ejemplos de dirección de correo electrónico empresariales</title>
+<link href="https://lilacstrategy.com//blog/ejemplos-de-direccion-de-correo-electronico/" rel="canonical">
+<link href="https://lilacstrategy.com/component/finder/search/?format=opensearch&amp;Itemid=101" rel="search" title="OpenSearch Lilac Strategy" type="application/opensearchdescription+xml">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753acd7a643345495334d238a41136a8f295.css" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753a82acf878562971788272f5cae10e4e21.css" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753a45f982b1e10480ec96f833f009067395.css" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753a799d3bd746093c7a75c645c88a0caf7e.css" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753a5b8843d505cf855d91797246dc90c4fa.css" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753ab19de9633e2cc9924e48c066c6800939.css" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753ad5d1a4fe65b6e7648f329b7433df0870.css" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753a8b69b043f937cc9d1b0c1a70798863d9.css" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753a1ffba2b3cd3da79dd751acd220433acc.css" class="jchoptimize-image-attributes">
+<link rel="stylesheet" href="/media/com_jchoptimize/cache/css/f9a214e4150947d2da808ede8852753a17ca5e712bcf32afb90e5773566ee33f.css" class="uk-margin-remove-adjacent">
+<link href="//fonts.googleapis.com/css?family=Lato" rel="stylesheet" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">
+<script type="application/json" class="joomla-script-options new" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">{"com_convertforms":{"baseURL":"\/component\/convertforms","debug":false,"forward_context":{"request":{"view":"article","task":null,"option":"com_content","layout":"blog","id":43}}},"joomla.jtext":{"COM_CONVERTFORMS_INVALID_RESPONSE":"Respuesta Invalida","COM_CONVERTFORMS_INVALID_TASK":"Tarea no válida","JLIB_JS_AJAX_ERROR_OTHER":"Se ha producido un aborto en la conexión mientras se recuperaban datos de JSON: Código de estado HTTP %s.","JLIB_JS_AJAX_ERROR_PARSE":"Se ha producido un error de análisis mientras se procesaban los siguientes datos de JSON:<br><code style=\"color:inherit;white-space:pre-wrap;padding:0;margin:0;border:0;background:inherit;\">%s<\/code>","ERROR":"Error","MESSAGE":"Mensaje","NOTICE":"Aviso","WARNING":"Advertencia","JCLOSE":"Cerrar","JOK":"OK","JOPEN":"Abrir"},"finder-search":{"url":"\/component\/finder\/?task=suggestions.suggest&amp;format=json&amp;tmpl=component&amp;Itemid=101"},"system.paths":{"root":"","rootFull":"https:\/\/lilacstrategy.com\/","base":"","baseFull":"https:\/\/lilacstrategy.com\/"},"csrf.token":"03a1dc18ad4e35b1a6fb85cb5f108989","system.keepalive":{"interval":840000,"uri":"\/component\/ajax\/?format=json"}}</script>
+<script type="application/ld+json" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lilacstrategy.com/#/schema/Organization/base","name":"Lilac Strategy","url":"https://lilacstrategy.com/","logo":{"@type":"ImageObject","@id":"https://lilacstrategy.com/#/schema/ImageObject/logo","url":"images/lilac/logo-lilac-24.png","contentUrl":"images/lilac/logo-lilac-24.png","width":250,"height":58},"image":{"@id":"https://lilacstrategy.com/#/schema/ImageObject/logo"},"sameAs":["https://www.facebook.com/Lilac.Strategy.LDA"]},{"@type":"WebSite","@id":"https://lilacstrategy.com/#/schema/WebSite/base","url":"https://lilacstrategy.com/","name":"Lilac Strategy","publisher":{"@id":"https://lilacstrategy.com/#/schema/Organization/base"},"potentialAction":{"@type":"SearchAction","target":"https://lilacstrategy.com/component/finder/search/?q={search_term_string}&amp;Itemid=101","query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://lilacstrategy.com/#/schema/WebPage/base","url":"https://lilacstrategy.com/blog/ejemplos-de-direccion-de-correo-electronico/","name":"Ejemplos de dirección de correo electrónico empresariales","description":"Te mostramos los ejemplos de direcciones de correo electrónico más usado por las empresas y te explicamos como tener cuentas de email profesional.\r\n","isPartOf":{"@id":"https://lilacstrategy.com/#/schema/WebSite/base"},"about":{"@id":"https://lilacstrategy.com/#/schema/Organization/base"},"inLanguage":"es-ES"},{"@type":"Article","@id":"https://lilacstrategy.com/#/schema/com_content/article/43","name":"Ejemplos de dirección de correo electrónico empresariales","headline":"Ejemplos de dirección de correo electrónico empresariales","inLanguage":"es-ES","thumbnailUrl":"images/lilac/imagenes-IA/correo-electronico-ejemplos.jpg","isPartOf":{"@id":"https://lilacstrategy.com/#/schema/WebPage/base"}}]}</script>
+<!-- Google tag (gtag.js) -->
+<!-- Start: Datos Estructurados de Google -->
+<script type="application/ld+json" data-type="gsd">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://lilacstrategy.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://lilacstrategy.com/blog/"},{"@type":"ListItem","position":3,"name":"Ejemplos de dirección de correo electrónico empresariales","item":"https://lilacstrategy.com/blog/ejemplos-de-direccion-de-correo-electronico/"}]}</script> <script type="application/ld+json" data-type="gsd">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://lilacstrategy.com/blog/ejemplos-de-direccion-de-correo-electronico/"},"headline":"Ejemplos de dirección de correo electrónico empresariales","description":"Te mostramos los ejemplos de direcciones de correo electrónico más usado por las empresas y te explicamos como tener cuentas de email profesional.","image":{"@type":"ImageObject","url":"https://lilacstrategy.com/images/lilac/imagenes-IA/correo-electronico-ejemplos.jpg"},"publisher":{"@type":"Organization","name":"Lilac Strategy","logo":{"@type":"ImageObject","url":"https://lilacstrategy.com/images/lilac/icono-lilac.png"}},"author":{"@type":"Person","name":"Virginia Ramos","url":"https://lilacstrategy.com/blog/ejemplos-de-direccion-de-correo-electronico/"},"datePublished":"2023-10-03T14:12:21+00:00","dateCreated":"2023-10-03T09:49:13+00:00","dateModified":"2025-08-30T20:05:33+00:00"}</script> <script type="application/ld+json" data-type="gsd">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://lilacstrategy.com/blog/ejemplos-de-direccion-de-correo-electronico/"},"headline":"Ejemplos de dirección de correo electrónico empresariales","description":"Tu dirección de correo electrónico y las de tus colaboradores son parte de la carta de presentación de tu empresa, definirlas correctamente es esencial para establecer una buena imagen en línea. En este artículo te contamos que es una dirección de correo electrónico profesional, cuáles son los formatos más usados y las mejores prácticas de estandarización para los miembros de tu organización. Prueba gratis por 14 días. Y difruta de un descuento exclusivo solicitando un código promocional. 10% de Descuento Para el primer año del plan Google Workspace Business Starter o el plan Google Workspace Business Standard Enviar ¿Qué es Google Workspace? Las 3 partes de una dirección de correo electrónico Antes de definir cuál será el formato de los correos de tu empresa, debes conocer las 3 partes de una dirección de correo electrónico: Nombre de Usuario: Es el fragmento ubicado delante de la @, no puede contener espacios ni caracteres especiales y solo acepta minúsculas. Es la parte de la dirección del correo electrónico que identifica al usuario. Símbolo de @ componente irremplazable de una dirección de correo electrónico desde su invención en 1971. (Lee sobre la historia del correo electrónico). Dominio este fragmento de texto representa a la empresa, institución o negocio. Es también, el nombre que se usa para ingresar a tu sitio web y a diferencia del nombre de usuario, será constante en todas las cuentas de correo de tus colaboradores. Cómo crear una cuenta de correo electrónico profesional El primer paso para tener un correo electrónico profesional es contar con un dominio con el nombre de tu empresa, institución, organización, etc. Las casillas de correo que terminan en: @gmail, @outlook o @yahoo, no te representan. Luego deberás elegir un servidor de correo electrónico para tu empresa, es decir, la empresa que te proveerán el servicio. Podrías empezar con las casillas de correo que te da tu proveedor de hosting, pero nosotros no lo recomendamos. Siempre es mejor delegar la gestión del correo a empresas especializadas como Google o Microsoft. Si ya tienes tu proveedor, es hora de crear las cuentas, aquí podrás obtener ideas de diferentes nombres de usuario. Ten presente que lo único que varía entre las diferentes direcciones de tu empresa, es el nombre de usuario que va delante de la @, el dominio será siempre el mismo. Y piensa que quizás hoy solo necesites un par de direcciones, pero en el futuro, cuando tu empresa crezca, necesitarás más y para organizarlas de forma prolija en mejor dejar establecidos los parámetros de antemano. Ejemplos de correo electrónico empresariales La estructura que adoptes para armar las direcciones de email de tu empresa depende de lo que consideres prioritario. Existen diferentes variantes, acá tienes ejemplos de direcciones de correos electrónicos usadas por muchas empresas. Nombre propio: Puede formarse con nombre.apellido@tudominio.com, apellido.nombre@tudominio.com o solo la inicial del nombre n.apelido@tudominio.com Es aconsejable utilizar punto o guion para separar las palabras. Eso lo hará más legible y evitará la aparición de palabras engañosas, como cuando se establece la inicial del nombre + apellido sin separación: Ej: cayala@tudominio.com en vez de carlos.ayala@tudominio.com Departamento: Puedes crear una dirección de correo para cada departamento de tu empresa: ventas@tudominio.com compras@tudominio.com tesoreria@tudominio.com administracion@tudominio.com direccion@tudominio.com legales@tudominio.com logistica@tudominio.com marketing@tudominio.com finanzas@tudominio.com En caso de que varias personas del mismo departamento deban recibir esos correos, lo mejor es crear un grupo o casilla compartida, en vez de como cuenta individual. Esto es posible en servicios como el de Google y Microsoft. Ubicación Geográfica: Muchas empresas gestionan el correo de varias subsidiarias con un único dominio, en ese caso puedes colocar en nombre de la sucursal de esta forma: argentina@tudominio.com, uruguay@tudominio.com o ventas.nyc@tudominio.com, ventas.bsas@tudominio.com Siglas o Acrónimos: Otras veces, por ser nombres de usuario muy largos, se elige la utlización abreviada. info@tudominio.com - (Información) rrhh@tudominio.com - (Recursos Humanos) i+d@tudominio.com - (Investigación y Desarrollo) ti@tudominio.com - (Tecnología de la Información) ceo@tudominio.com - (Director Ejecutivo) cfo@tudominio.com - (Director Financiero) coo@tudominio.com - (Director de Operaciones) cto@tudominio.com - (Director de Tecnología) Puede que te interese leer: Cómo modificar una dirección de correo electrónico Si por algún motivo, luego de haberla usado durante un tiempo, deseas reemplazar una dirección de correo electrónico por otra, es recomendable convertirla en alias de la nueva para evitar perder información que pueda llegar a futuro a esa antigua casilla. Convirtiendola en alias (o en buzón compartido en Microsoft), esa cuenta sigue recibiendo sin necesidad de pagar una licencia. En este artículo te explicamos Qué es un alias de correo y te mostramos algunos ejemplos No todos los proveedores permiten la creación de alias o buzones compartidos, si ese fuese tu caso, podrías configurar provisoriamente una redirección de la vieja casilla hacia la nueva, para ir descartándola de a poco, mientras tus contactos son informados de este cambio. Artículos relacionados","image":{"@type":"ImageObject","url":"https://lilacstrategy.com/images/lilac/imagenes-IA/correo-electronico-ejemplos.jpg"},"publisher":{"@type":"Organization","name":"Lilac Strategy","logo":{"@type":"ImageObject","url":"https://lilacstrategy.com/images/lilac/icono-lilac.png"}},"author":{"@type":"Person","name":"Virginia Ramos","url":"https://lilacstrategy.com/blog/ejemplos-de-direccion-de-correo-electronico/"},"datePublished":"2023-10-03T14:12:21+00:00","dateCreated":"2023-10-03T09:49:13+00:00","dateModified":"2025-08-30T20:05:33+00:00"}</script>
+<!-- End: Datos Estructurados de Google -->
+</head>
+<body class="">
+<div class="uk-hidden-visually uk-notification uk-notification-top-left uk-width-auto">
+<div class="uk-notification-message">
+<a href="#tm-main" class="uk-link-reset">Skip to main content</a>
+</div>
+</div>
+<div class="tm-page">
+<header class="tm-header-mobile uk-hidden@m">
+<div class="uk-navbar-container">
+<div class="uk-container uk-container-expand">
+<nav class="uk-navbar" uk-navbar="{&quot;align&quot;:&quot;center&quot;,&quot;container&quot;:&quot;.tm-header-mobile&quot;,&quot;boundary&quot;:&quot;.tm-header-mobile .uk-navbar-container&quot;,&quot;target-x&quot;:&quot;.tm-header-mobile .uk-navbar&quot;}">
+<div class="uk-navbar-left ">
+<a href="https://lilacstrategy.com/" aria-label="Volver al Inicio" class="uk-logo uk-navbar-item">
+<img alt="Lilac Strategy" loading="eager" width="220" height="50" src="/images/lilac/logo-lilac-2.svg"><img class="uk-logo-inverse" alt="Lilac Strategy" loading="eager" width="220" height="52" src="/images/lilac/logo-lilac-inverse.svg"></a>
+</div>
+<div class="uk-navbar-right">
+<a uk-toggle href="#tm-dialog-mobile" class="uk-navbar-toggle">
+<div uk-navbar-toggle-icon></div>
+</a>
+</div>
+</nav>
+</div>
+</div>
+<div id="tm-dialog-mobile" uk-offcanvas="container: true; overlay: true" mode="slide" flip>
+<div class="uk-offcanvas-bar uk-flex uk-flex-column">
+<button class="uk-offcanvas-close uk-close-large" type="button" uk-close uk-toggle="cls: uk-close-large; mode: media; media: @s"></button>
+<div class="uk-margin-auto-bottom">
+<div class="uk-grid uk-child-width-1-1" uk-grid> <div>
+<div class="uk-panel" id="module-menu-dialog-mobile">
+<ul class="uk-nav uk-nav-default uk-nav-accordion" uk-nav="targets: &gt; .js-accordion">
+<li class="item-101"><a href="/" title="Diseño web, Marketing Digital y Tecnología aplicada para Pymes">Inicio</a></li>
+<li class="item-111 js-accordion uk-parent"><a href>Servicios <span uk-nav-parent-icon></span></a>
+<ul class="uk-nav-sub">
+<li class="item-110"><a href="/servicios/diseno-web/">Diseño Web</a></li></ul></li>
+<li class="item-102 uk-active"><a href="/blog/">Blog</a></li>
+<li class="item-127"><a href="/contacto/">Contacto</a></li></ul>
+</div>
+</div> <div>
+<div class="uk-panel" id="module-tm-4">
+<form id="search-tm-4" action="/component/finder/search/?Itemid=101" method="get" role="search" class="uk-search js-finder-searchform uk-search-default uk-width-1-1"><span uk-search-icon></span><input name="q" class="js-finder-search-query uk-search-input" placeholder="Buscar" required aria-label="Buscar" type="search"><input type="hidden" name="Itemid" value="101"></form>
+</div>
+</div></div>
+</div>
+</div>
+</div>
+</header>
+<header class="tm-header uk-visible@m">
+<div class="uk-navbar-container">
+<div class="uk-container">
+<nav class="uk-navbar" uk-navbar="{&quot;align&quot;:&quot;center&quot;,&quot;container&quot;:&quot;.tm-header&quot;,&quot;boundary&quot;:&quot;.tm-header .uk-navbar-container&quot;,&quot;target-x&quot;:&quot;.tm-header .uk-navbar&quot;}">
+<div class="uk-navbar-left ">
+<a href="https://lilacstrategy.com/" aria-label="Volver al Inicio" class="uk-logo uk-navbar-item">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/3a/logo-lilac-24-3a9d4627.webp 250w" sizes="(min-width: 250px) 250px">
+<img alt="Lilac Strategy" loading="eager" src="/templates/yootheme/cache/36/logo-lilac-24-36da1aa3.png" width="250" height="58">
+</picture><img class="uk-logo-inverse" alt="Lilac Strategy" loading="eager" width="250" height="59" src="/images/lilac/logo-lilac-inverse.svg"></a>
+</div>
+<div class="uk-navbar-right">
+<ul class="uk-navbar-nav">
+<li class="item-101"><a href="/" title="Diseño web, Marketing Digital y Tecnología aplicada para Pymes">Inicio</a></li>
+<li class="item-111 uk-parent"><a role="button">Servicios <span uk-navbar-parent-icon></span></a>
+<div class="uk-drop uk-navbar-dropdown" mode="click" pos="bottom-center" style="width: 1000px;"><div class="uk-grid-margin uk-container"><div class="uk-grid tm-grid-expand uk-grid-divider" uk-grid>
+<div class="uk-grid-item-match uk-flex-middle uk-width-2-3@m">
+<div class="uk-panel uk-width-1-1">
+<div class="uk-panel uk-margin"><div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid>
+<div class="uk-width-1-3@m">
+<div class="uk-margin-remove-vertical">
+<a class="el-link" href="/servicios/diseno-web"><img src="/images/lilac/blog/responsive-web-design.gif" width="300" height="300" class="el-image" alt="Diseño web desponsivo" loading="eager"></a>
+</div>
+</div>
+<div class="uk-grid-item-match uk-flex-middle uk-width-2-3@m">
+<div class="uk-panel uk-width-1-1">
+<div class="uk-h3"> <a class="el-link uk-link-reset" href="/servicios/diseno-web">Diseño web + SEO</a> </div><div class="uk-panel uk-text-lead uk-margin">Elige uno de los planes o consulta para un mejor asesoramiento.</div>
+</div>
+</div></div></div>
+</div>
+</div>
+<div class="uk-width-1-3@m">
+<div class="uk-panel uk-margin">
+<a href="/blog/3-conceptos-basicos-sobre-diseno-web/">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/8c/dominio-dropdown-menu-8c2873ad.webp 700w" sizes="(min-width: 700px) 700px">
+<img src="/templates/yootheme/cache/08/dominio-dropdown-menu-089038f3.jpeg" width="700" height="487" alt="que son dominio, hosting y sitio web" loading="eager" class="el-image">
+</picture>
+</a>
+<div class="uk-padding-small uk-margin-remove-first-child">
+<div class="el-title uk-text-lead uk-margin-top uk-margin-remove-bottom">                        3 conceptos básicos sobre diseño web                    </div>
+</div>
+</div>
+</div></div></div></div></li>
+<li class="item-102 uk-active"><a href="/blog/">Blog</a></li>
+<li class="item-127"><a href="/contacto/">Contacto</a></li></ul>
+<div class="uk-navbar-item" id="module-tm-3">
+<form id="search-tm-3" action="/component/finder/search/?Itemid=101" method="get" role="search" class="uk-search js-finder-searchform uk-search-navbar"><span uk-search-icon></span><input name="q" class="js-finder-search-query uk-search-input" placeholder="Buscar" required aria-label="Buscar" type="search"><input type="hidden" name="Itemid" value="101"></form>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</header>
+<div id="module-110" class="builder"><!-- Builder #module-110 -->
+<div class="ruta uk-section-muted uk-section uk-section-small">
+<div class="uk-container">
+<div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid>
+<div class="uk-width-1-2@m">
+<nav aria-label="Breadcrumb">
+<ul class="uk-breadcrumb uk-margin-remove-bottom" vocab="https://schema.org/" typeof="BreadcrumbList">
+<li property="itemListElement" typeof="ListItem"> <a href="/" property="item" typeof="WebPage"><span property="name">Inicio</span></a>
+<meta property="position" content="1">
+</li>
+<li property="itemListElement" typeof="ListItem"> <a href="/blog/" property="item" typeof="WebPage"><span property="name">Blog</span></a>
+<meta property="position" content="2">
+</li>
+<li property="itemListElement" typeof="ListItem"> <span property="name" aria-current="page">Ejemplos de dirección de correo electrónico empresariales</span> <meta property="position" content="3">
+</li>
+</ul>
+</nav>
+</div>
+<div class="uk-width-1-2@m">
+</div></div>
+</div>
+</div></div>
+<main id="tm-main" >
+<div id="system-message-container" aria-live="polite"></div>
+<!-- Builder #page -->
+<div class="uk-section-default uk-section">
+<div class="uk-container">
+<div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid>
+<div class="uk-width-3-4@m">
+<h1 class="uk-h1">        Ejemplos de dirección de correo electrónico empresariales    </h1><div class="uk-panel uk-margin">Tu dirección de correo electrónico y las de tus colaboradores son parte de la <spam class="uk-text-emphasis uk-text-bold">carta de presentación de tu empresa</spam>, definirlas correctamente es esencial para establecer una buena imagen en línea. 
+    <br/><br/>
+En este artículo te contamos que es una<spam class="uk-text-emphasis uk-text-bold"> dirección de correo electrónico profesional,</spam>  cuáles son los formatos más usados y las mejores prácticas de estandarización para los miembros de tu organización.
+
+</div>
+<div class="uk-margin">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/c5/correo-electronico-ejemplos-c5e64ebc.webp 768w, /templates/yootheme/cache/54/correo-electronico-ejemplos-5444ded0.webp 1024w, /templates/yootheme/cache/e7/correo-electronico-ejemplos-e74535f3.webp 1364w, /templates/yootheme/cache/47/correo-electronico-ejemplos-479435ce.webp 1365w" sizes="(min-width: 1365px) 1365px">
+<img src="/templates/yootheme/cache/e2/correo-electronico-ejemplos-e223dd3d.jpeg" width="1365" height="768" class="el-image" alt="Ejemplos de dirección de correo electrónico" loading="eager">
+</picture>
+</div>
+</div>
+<div class="uk-width-1-4@m">
+<div class="uk-panel uk-margin-large uk-text-center@m uk-text-center"><a href="https://referworkspace.app.goo.gl/Hqoj" target="_blank"><img src="https://storage.googleapis.com/referworkspace-asset/img/digitalbuttons/digital_button_es.png" alt="Google Workspace Referal Link"></a>
+<br/>
+<div class="uk-text-small uk-margin-small"> 
+    Prueba gratis por 14 días.
+<br/>
+ Y difruta de un descuento exclusivo solicitando un código promocional.<br/>
+<br/>
+<div id="cf_3" class="convertforms cf cf-img-above cf-form-bottom cf-success-hideform  cf-hasLabels   cf-labelpos-top" data-id="3" data-cf-hp="" data-cf-tts="">
+<form name="cf3" id="cf3" method="post" action="#">
+<div class="cf-form-wrap cf-col-16 " style="background-color:none">
+<div class="cf-response" aria-live="polite" id="cf_3_response"></div>
+<div class="cf-fields">
+<div class="cf-control-group uk-h2 uk-text-secondary uk-margin-remove" data-key="9" data-name="heading_9" data-type="heading" >
+<div class="cf-control-input">
+<h4 class="cf-heading">10% de Descuento</h4>
+</div>
+</div>
+<div class="cf-control-group " data-key="6" data-name="html_6" data-type="html" >
+<div class="cf-control-input">
+<div>
+<div class="el-meta uk-text-meta" style="text-align: center;">Para el primer año del plan <strong>Google Workspace Business Starter</strong> o el plan <strong>Google Workspace Business Standard</strong></div></div>	</div>
+</div>
+<div class="cf-control-group " data-key="7" data-name="emptyspace_7" data-type="emptyspace" >
+<div class="cf-control-input">
+<div style="height: 5px;"></div>	</div>
+</div>
+<div class="cf-control-group " data-key="1" data-name="Nombre" data-type="text" >
+<div class="cf-control-input">
+<input type="text" name="cf[Nombre]" id="form3_nombre"
+	
+			aria-label="Nombre"
+	
+	
+			placeholder="Nombre"
+	
+		
+	
+	
+	
+	
+	
+	
+	class="cf-input  "
+>	</div>
+</div>
+<div class="cf-control-group " data-key="0" data-name="email" data-type="email" data-required>
+<div class="cf-control-input">
+<input type="email" name="cf[email]" id="form3_email"
+	
+			aria-label="Email"
+	
+			required
+		aria-required="true"
+	
+			placeholder="Email"
+	
+		
+	
+	
+	
+	
+	
+	
+	class="cf-input  "
+>	</div>
+</div>
+<div class="cf-control-group " data-key="8" data-name="comentario" data-type="text" >
+<div class="cf-control-input">
+<input type="text" name="cf[comentario]" id="form3_comentario"
+	
+			aria-label="Comentario"
+	
+	
+			placeholder="Comentario"
+	
+		
+	
+	
+	
+	
+	
+	
+	class="cf-input  "
+>	</div>
+</div>
+<div class="cf-control-group " data-key="2" data-name="submit_2" data-type="submit" >
+<div class="cf-control-input">
+<div class="cf-text-left">
+<button type="submit" class="cf-btn  ">
+<span class="cf-btn-text">Enviar</span>
+<span class="cf-spinner-container">
+<span class="cf-spinner">
+<span class="bounce1" role="presentation"></span>
+<span class="bounce2" role="presentation"></span>
+<span class="bounce3" role="presentation"></span>
+</span>
+</span>
+</button>
+</div>
+</div>
+</div>	</div>
+</div>
+<input type="hidden" name="cf[form_id]" value="3">
+<input type="hidden" name="03a1dc18ad4e35b1a6fb85cb5f108989" value="1">
+</form>
+</div><br/>
+<a href="/que-es-google-workspace">¿Qué es Google Workspace?</a>
+</div> </div>
+<div class="uk-panel">
+<div class="uk-grid tm-grid-expand uk-child-width-1-1 uk-grid-margin">
+<div class="uk-width-1-1">
+<div><div class="uk-panel uk-text-center">
+<a href="https://hostinger.com?REFERRALCODE=1VIRGINIA08">
+<img src="/images/lilac/sponsor-hostinger.png" alt="Hostinger web hosting" width="600" height="350"></a>
+</div> </div><div class="uk-panel uk-text-small uk-text-success uk-position-relative uk-margin-remove-vertical uk-text-center" style="top: -30px;">Servicio de hosting recomendado. Planes a partir de 3 USD/Mes</div><div class="uk-panel uk-text-small uk-text-muted uk-margin-remove-vertical uk-text-center@m uk-text-center"><button class="uk-button uk-button-text" uk-tooltip="title: Esta publicidad contiene un enlace de afiliado. Ver más información en pie de página ; pos: bottom">Publicidad</button></div>
+</div></div>
+</div>
+</div></div><div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid>
+<div class="uk-width-3-4@m">
+<h2 class="uk-h2 uk-margin-medium">        Las 3 partes de una dirección de correo electrónico 
+    </h2>
+<div class="uk-margin uk-text-center">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/d2/correo-electronico-empresarial-d2323080.webp 600w, /templates/yootheme/cache/c2/correo-electronico-empresarial-c268de28.webp 768w, /templates/yootheme/cache/0f/correo-electronico-empresarial-0f1cc3d8.webp 861w, /templates/yootheme/cache/e5/correo-electronico-empresarial-e59a1eba.webp 862w" sizes="(min-width: 600px) 600px">
+<img src="/templates/yootheme/cache/4a/correo-electronico-empresarial-4ab0c6f9.jpeg" width="600" height="114" class="el-image" alt="3 partes de una cuenta de correo electronico" loading="eager">
+</picture>
+</div><div class="uk-panel uk-margin" id="intro">Antes de definir cuál será el formato de los correos de tu empresa, debes conocer las 3 partes de una dirección de correo electrónico: 
+</div>
+<ul class="uk-list uk-list-decimal uk-list-collapse">
+<li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">Nombre de Usuario:</spam> Es el fragmento ubicado delante de la @, no puede contener espacios ni caracteres especiales y solo acepta minúsculas. Es la parte de la dirección del correo electrónico que identifica al usuario.</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">Símbolo de @</spam> componente irremplazable de una dirección de correo electrónico desde su invención en 1971. (Lee sobre la <a href="/blog/ejemplos-de-direccion-de-correo-electronico">historia del correo electrónico</a>).</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">Dominio</spam> este fragmento de texto representa a la empresa, institución o negocio. Es también, el nombre que se usa para ingresar a tu sitio web y a diferencia del nombre de usuario,  será constante en todas las cuentas de correo de tus colaboradores.</div> </li>
+</ul>
+</div>
+<div class="uk-width-1-4@m">
+</div></div><div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid>
+<div class="uk-width-3-4@m">
+<h2 class="uk-h2 uk-margin-medium">        Cómo crear una cuenta de correo electrónico profesional
+
+    </h2><div class="uk-panel uk-margin" id="intro">El primer paso para tener un correo electrónico profesional es contar con un <a href="/blog/3-conceptos-basicos-sobre-diseno-web">dominio</a> con el nombre de tu empresa, institución, organización, etc. Las casillas de correo que terminan en: @gmail, @outlook o @yahoo, no te representan.
+<br/><br/>
+Luego deberás elegir un <a href="/blog/servidores-de-correo-electronico-para-empresas">servidor de correo electrónico para tu empresa,
+</a> es decir, la empresa que te proveerán el servicio. Podrías empezar con las casillas de correo que te da tu proveedor de hosting, pero nosotros no lo recomendamos. Siempre es mejor delegar la gestión del correo a empresas especializadas como Google o Microsoft.
+<br/><br/>
+Si ya tienes tu proveedor, es hora de crear las cuentas, aquí podrás obtener ideas de diferentes nombres de usuario. Ten presente que lo único que varía entre las diferentes direcciones de tu empresa, es el nombre de usuario que va delante de la @, <spam class="uk-text-emphasis uk-text-bold">el dominio será siempre el mismo</spam>. Y piensa que quizás hoy solo necesites un par de direcciones, pero en el futuro, cuando tu empresa crezca, necesitarás más y para organizarlas de forma prolija en mejor dejar establecidos los parámetros de antemano.
+</div>
+<h2 class="uk-h2 uk-margin-medium">        Ejemplos de correo electrónico empresariales
+
+    </h2><div class="uk-panel uk-margin" id="intro">La estructura que adoptes para armar las direcciones de email de tu empresa depende de lo que consideres prioritario. Existen diferentes variantes, acá tienes ejemplos de direcciones de correos electrónicos usadas por muchas empresas.</div><div class="uk-panel uk-margin" id="intro"><h3 class="uk-text-emphasis uk-text-bold">Nombre propio:</h3> 
+Puede formarse con <spam class="uk-text-emphasis uk-text-bold">nombre.apellido</spam>@tudominio.com, <spam class="uk-text-emphasis uk-text-bold">apellido.nombre</spam>@tudominio.com o solo la inicial del nombre <spam class="uk-text-emphasis uk-text-bold">n.apelido</spam>@tudominio.com
+<br/><br/>
+Es aconsejable utilizar punto o guion para separar las palabras. Eso lo hará más legible y evitará la aparición de palabras engañosas, como cuando se establece la inicial del nombre + apellido sin separación: Ej: <spam class="uk-text-emphasis uk-text-bold">cayala</spam>@tudominio.com en vez de <spam class="uk-text-emphasis uk-text-bold">carlos.ayala</spam>@tudominio.com
+
+</div>
+</div>
+<div class="uk-width-1-4@m">
+<div class="uk-panel">
+<div class="uk-margin-remove-last-child custom" >
+<!-- Anuncio gráfico responsivo -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-9348852252050886"
+     data-ad-slot="6966360805"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+</div>
+</div>
+</div></div><div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid>
+<div class="uk-width-3-4@m">
+<div class="uk-panel uk-margin" id="intro"><h3 class="uk-text-emphasis uk-text-bold"> Departamento:</h3> Puedes crear una dirección de correo para cada departamento de tu empresa: </div>
+<ul class="uk-list uk-list-hyphen uk-list-collapse">
+<li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">ventas</spam>@tudominio.com</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">compras</spam>@tudominio.com</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">tesoreria</spam>@tudominio.com</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">administracion</spam>@tudominio.com</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">direccion</spam>@tudominio.com</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">legales</spam>@tudominio.com</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">logistica</spam>@tudominio.com</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">marketing</spam>@tudominio.com</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">finanzas</spam>@tudominio.com</div> </li>
+</ul><div class="uk-panel uk-margin" id="intro">En caso de que varias personas del mismo departamento deban recibir esos correos, lo mejor es crear un grupo o casilla compartida, en vez de como cuenta individual.
+Esto es posible en servicios como el de Google y Microsoft.
+</div><div class="uk-panel uk-margin" id="intro"><h3 class="uk-text-emphasis uk-text-bold"> Ubicación Geográfica:</h3> Muchas empresas gestionan el correo de varias subsidiarias con un único dominio, en ese caso puedes colocar en nombre de la sucursal de esta forma: 
+<spam class="uk-text-emphasis uk-text-bold">argentina</spam>@tudominio.com, <spam class="uk-text-emphasis uk-text-bold">uruguay</spam>@tudominio.com o <spam class="uk-text-emphasis uk-text-bold">ventas.nyc</spam>@tudominio.com, <spam class="uk-text-emphasis uk-text-bold">ventas.bsas</spam>@tudominio.com
+
+</div><div class="uk-panel uk-margin" id="intro"><h3 class="uk-text-emphasis uk-text-bold"> Siglas o Acrónimos:</h3> Otras veces, por ser nombres de usuario muy largos, se elige la utlización
+<spam class="uk-text-emphasis uk-text-bold">abreviada.</spam>
+</div>
+<ul class="uk-list uk-list-hyphen uk-list-collapse">
+<li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">info</spam>@tudominio.com - (Información)</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">rrhh</spam>@tudominio.com - (Recursos Humanos)</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">i+d</spam>@tudominio.com - (Investigación y Desarrollo)</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">ti</spam>@tudominio.com - (Tecnología de la Información)</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">ceo</spam>@tudominio.com - (Director Ejecutivo)</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">cfo</spam>@tudominio.com - (Director Financiero)</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">coo</spam>@tudominio.com - (Director de Operaciones)</div> </li> <li class="el-item"> <div class="el-content uk-panel"><spam class="uk-text-emphasis uk-text-bold">cto</spam>@tudominio.com - (Director de Tecnología)</div> </li>
+</ul>
+</div>
+<div class="uk-width-1-4@m">
+<hr>
+<div class="uk-margin">
+<div class="uk-grid uk-child-width-1-1 uk-child-width-1-1@s uk-child-width-1-1@m uk-child-width-1-1@l uk-child-width-1-1@xl uk-grid-row-medium uk-grid-match"> <div>
+<div class="el-item uk-panel uk-margin-remove-first-child">
+<div class="el-meta uk-text-meta uk-text-muted">Puede que te interese leer:</div>
+<h4 class="el-title uk-h3 uk-link-reset uk-margin-remove-top uk-margin-remove-bottom"> <a href="/blog/funciones-de-gmail-que-mejoran-tu-productividad/">Funciones de Gmail que mejoran tu productividad</a> </h4>
+<a href="/blog/funciones-de-gmail-que-mejoran-tu-productividad/">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/57/portada-youtube-gmail-57a7ca9e.webp 768w, /templates/yootheme/cache/31/portada-youtube-gmail-31131196.webp 1024w, /templates/yootheme/cache/b0/portada-youtube-gmail-b05006c9.webp 1280w" sizes="(min-width: 1280px) 1280px">
+<img src="/templates/yootheme/cache/51/portada-youtube-gmail-512af35f.jpeg" width="1280" height="720" alt="" loading="lazy" class="el-image uk-margin-small-top">
+</picture>
+</a>
+</div></div>
+</div>
+</div><hr>
+</div></div><div class="uk-grid tm-grid-expand uk-grid-margin" uk-grid>
+<div class="uk-width-3-4@m">
+<h2 class="uk-h2 uk-margin-medium">        Cómo modificar una dirección de correo electrónico
+
+    </h2><div class="uk-panel uk-margin-large uk-margin-remove-bottom" id="intro">Si por algún motivo, luego de haberla usado durante un tiempo, deseas reemplazar una dirección de correo electrónico por otra, es recomendable convertirla en alias de la nueva para evitar perder información que pueda llegar a futuro a esa antigua casilla. Convirtiendola en alias (o en buzón compartido en Microsoft), esa cuenta sigue recibiendo sin necesidad de pagar una licencia.
+<br/><br/>
+En este artículo te explicamos <a href="/blog/alias-de-correo-que-es-y-algunos-ejemplos-de-uso"> Qué es un alias de correo y te mostramos algunos ejemplos
+</a>
+<br/><br/>
+No todos los proveedores permiten la creación de alias o buzones compartidos, si ese fuese tu caso, podrías configurar provisoriamente una redirección de la vieja casilla hacia la nueva, para ir descartándola de a poco, mientras tus contactos son informados de este cambio.
+</div><hr>
+<div class="uk-panel">
+<div class="uk-grid tm-grid-expand uk-child-width-1-1 uk-grid-margin">
+<div class="uk-width-1-1">
+<div class="uk-margin uk-text-left" uk-slider>
+<div class="uk-position-relative">
+<div class="uk-slider-container">
+<div class="uk-slider-items"> <div class="uk-width-1-1 uk-width-1-1@s uk-width-1-1@m uk-width-1-1@l uk-width-1-1@xl uk-flex">
+<div class="el-item uk-width-1-1 uk-flex uk-flex-column">
+<a class="uk-flex-1 uk-panel uk-tile-default uk-tile-hover uk-padding-small uk-link-toggle" href="https://lilacstrategy.com/autores/virginia-ramos">
+<div class="uk-grid-small uk-flex-middle" uk-grid>
+<div class="uk-width-auto@m">
+<img src="/images/lilac/blog/avatar-virginia-small.gif" width="150" height="150" alt="avatar Virginia Ramos" loading="lazy" class="el-image">
+</div>
+<div class="uk-width-expand uk-margin-remove-first-child">
+<div class="el-meta uk-text-meta uk-text-muted">Escrito por: </div>
+<div class="el-title uk-h3 uk-margin-remove-top uk-margin-remove-bottom">                        Virginia Ramos                    </div>
+<div class="el-content uk-panel uk-text-small uk-text-left uk-margin-small-top">Estudié Diseño en Comunicación Visual en la Universidad Nacional de La Plata, Argentina. Trabajo desde siempre desarrollando sitios web para pequeñas y medianas empresas.</div>
+</div>
+</div>
+</a>
+</div></div> </div>
+</div>
+<div class="uk-visible@xl uk-position-medium uk-position-center-left-out" uk-inverse uk-toggle="cls: uk-position-center-left-out uk-position-center-left; mode: media; media: @xl"> <a class="el-slidenav" href="#" uk-slidenav-previous uk-slider-item="previous"></a> </div>
+<div class="uk-visible@xl uk-position-medium uk-position-center-right-out" uk-inverse uk-toggle="cls: uk-position-center-right-out uk-position-center-right; mode: media; media: @xl"> <a class="el-slidenav" href="#" uk-slidenav-next uk-slider-item="next"></a> </div>
+</div>
+<div class="uk-margin-top uk-visible@s" uk-inverse>
+<ul class="el-nav uk-slider-nav uk-dotnav uk-flex-center" uk-margin></ul>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<div class="uk-width-1-4@m">
+<div class="uk-panel">
+<div class="uk-margin-remove-last-child custom" >
+<div class="uk-margin-remove-last-child custom" >
+<!-- Anuncio gráfico responsivo -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-9348852252050886"
+     data-ad-slot="6966360805"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+</div>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<div class="uk-section-muted uk-section uk-section-small">
+<div class="uk-container">
+<div class="uk-grid-margin uk-container uk-container-xlarge"><div class="uk-grid tm-grid-expand uk-child-width-1-1">
+<div class="uk-width-1-1">
+<div class="uk-h2 uk-text-emphasis uk-margin-small uk-text-center">        Artículos relacionados    </div>
+<div class="uk-margin uk-text-left@m uk-text-center" uk-slider="autoplay: 1; pauseOnHover: false;">
+<div class="uk-position-relative">
+<div class="uk-slider-container">
+<div class="uk-slider-items uk-grid"> <div class="uk-width-1-1 uk-width-1-2@s uk-width-1-3@m uk-width-1-3@l uk-width-1-3@xl uk-flex">
+<div class="el-item uk-width-1-1 uk-flex uk-flex-column">
+<a class="uk-flex-1 uk-panel uk-margin-remove-first-child uk-link-toggle" href="/blog/historia-del-correo-electronico/">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/8d/historia-correo-electronico-8de14a8b.webp 768w, /templates/yootheme/cache/bc/historia-correo-electronico-bc2b65c0.webp 1024w, /templates/yootheme/cache/75/historia-correo-electronico-757c9638.webp 1280w" sizes="(min-width: 1280px) 1280px">
+<img src="/templates/yootheme/cache/ba/historia-correo-electronico-ba4f6bfd.jpeg" width="1280" height="720" alt="Historia del correo electrónico" loading="lazy" class="el-image">
+</picture>
+<div class="el-meta uk-text-meta uk-margin-small-top">Correo Electrónico</div>
+<div class="el-title uk-h3 uk-margin-top uk-margin-remove-bottom"> <span class="uk-link-heading">Historia del Correo Electrónico</span> </div>
+</a>
+</div></div> <div class="uk-width-1-1 uk-width-1-2@s uk-width-1-3@m uk-width-1-3@l uk-width-1-3@xl uk-flex">
+<div class="el-item uk-width-1-1 uk-flex uk-flex-column">
+<a class="uk-flex-1 uk-panel uk-margin-remove-first-child uk-link-toggle" href="/blog/como-comenzar-a-hacer-email-marketing-y-algunos-ejemplos-de-contenido/">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/9d/email-marketing-9ddd9b55.webp 768w, /templates/yootheme/cache/7b/email-marketing-7b5f5aa0.webp 1024w, /templates/yootheme/cache/c8/email-marketing-c85eb183.webp 1364w, /templates/yootheme/cache/b3/email-marketing-b3a21239.webp 1365w" sizes="(min-width: 1365px) 1365px">
+<img src="/templates/yootheme/cache/96/email-marketing-969314e7.jpeg" width="1365" height="768" alt="email marketing" loading="lazy" class="el-image">
+</picture>
+<div class="el-meta uk-text-meta uk-margin-small-top">Correo Electrónico, Marketing, Software</div>
+<div class="el-title uk-h3 uk-margin-top uk-margin-remove-bottom"> <span class="uk-link-heading">Cómo hacer email marketing paso a paso</span> </div>
+</a>
+</div></div> <div class="uk-width-1-1 uk-width-1-2@s uk-width-1-3@m uk-width-1-3@l uk-width-1-3@xl uk-flex">
+<div class="el-item uk-width-1-1 uk-flex uk-flex-column">
+<a class="uk-flex-1 uk-panel uk-margin-remove-first-child uk-link-toggle" href="/blog/que-es-el-spam/">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/6e/spam-6e06f536.webp 768w, /templates/yootheme/cache/85/spam-858ed59c.webp 1024w, /templates/yootheme/cache/36/spam-368f3ebf.webp 1364w, /templates/yootheme/cache/0e/spam-0e32cbc9.webp 1365w" sizes="(min-width: 1365px) 1365px">
+<img src="/templates/yootheme/cache/b3/spam-b3504637.jpeg" width="1365" height="768" alt="que es spam" loading="lazy" class="el-image">
+</picture>
+<div class="el-meta uk-text-meta uk-margin-small-top">Correo Electrónico</div>
+<div class="el-title uk-h3 uk-margin-top uk-margin-remove-bottom"> <span class="uk-link-heading">Qué es el Spam</span> </div>
+</a>
+</div></div> <div class="uk-width-1-1 uk-width-1-2@s uk-width-1-3@m uk-width-1-3@l uk-width-1-3@xl uk-flex">
+<div class="el-item uk-width-1-1 uk-flex uk-flex-column">
+<a class="uk-flex-1 uk-panel uk-margin-remove-first-child uk-link-toggle" href="/blog/que-es-imap/">
+<picture>
+<source type="image/webp" srcset="/templates/yootheme/cache/29/IMAP-correo-electronico-29c0f8b3.webp 768w, /templates/yootheme/cache/13/IMAP-correo-electronico-13f5dc2a.webp 1024w, /templates/yootheme/cache/a0/IMAP-correo-electronico-a0f43709.webp 1364w, /templates/yootheme/cache/0a/IMAP-correo-electronico-0a4b9f1b.webp 1365w" sizes="(min-width: 1365px) 1365px">
+<img src="/templates/yootheme/cache/63/IMAP-correo-electronico-63935390.jpeg" width="1365" height="768" alt="protocolo de conexión imap creado con IA" loading="lazy" class="el-image">
+</picture>
+<div class="el-meta uk-text-meta uk-margin-small-top">Correo Electrónico, Hosting, Software</div>
+<div class="el-title uk-h3 uk-margin-top uk-margin-remove-bottom"> <span class="uk-link-heading">Qué es IMAP</span> </div>
+</a>
+</div></div> </div>
+</div>
+<div class="uk-visible@xl uk-position-medium uk-position-center-left-out" uk-inverse uk-toggle="cls: uk-position-center-left-out uk-position-center-left; mode: media; media: @xl"> <a class="el-slidenav" href="#" uk-slidenav-previous uk-slider-item="previous"></a> </div>
+<div class="uk-visible@xl uk-position-medium uk-position-center-right-out" uk-inverse uk-toggle="cls: uk-position-center-right-out uk-position-center-right; mode: media; media: @xl"> <a class="el-slidenav" href="#" uk-slidenav-next uk-slider-item="next"></a> </div>
+</div>
+<div class="uk-margin-top uk-visible@s" uk-inverse>
+<ul class="el-nav uk-slider-nav uk-dotnav uk-flex-center" uk-margin></ul>
+</div>
+</div>
+</div></div></div>
+</div>
+</div>
+</main>
+<footer>
+<!-- Builder #footer -->
+<div class="pie-pagina uk-section-default uk-section uk-padding-remove-vertical">
+<div id="footer#4" class="uk-grid tm-grid-expand uk-grid-small uk-margin-remove-vertical" uk-grid>
+<div class="uk-width-1-1@s uk-width-1-2@m">
+<div class="uk-h2 uk-heading-bullet uk-text-muted uk-margin-small">        Quiénes somos    </div><div class="uk-panel uk-text-muted uk-margin-medium uk-margin-remove-top" id="footer#0">Somos un equipo de trabajo con más de 20 años de experiencia ayudando a pequeñas empresas en la transformación digital. <br/>
+Entendemos que tienes muchas preguntas y estamos aquí para responderlas y guiarte en la toma de decisiones, sin tecnicismos y enfocados exclusivamente en la obtención de resultados. 
+
+</div>
+</div>
+<div class="uk-width-1-2@s uk-width-1-4@m">
+<div class="uk-h2 uk-heading-bullet uk-text-muted uk-margin-small">        Servicios    </div><div class="uk-panel uk-text-muted uk-margin-medium uk-margin-remove-top" id="footer#1"><a href="https://calendly.com/lilacstrategy/consultoria" target="_blanck" style=" color:#6A6085;">Consultoría IT</a><br/>
+<a href="/blog/servidores-de-correo-electronico-para-empresas" style=" color:#6A6085;">Gestion de Correo Empresarial</a>
+<br/>
+<a href="/servicios/diseno-web" style=" color:#6A6085;">Diseño Web para Empresas</a>
+<br/>
+<a href="/blog/marketing-digital-para-pymes" style=" color:#6A6085;">Marketing Digital</a>
+</div>
+</div>
+<div class="uk-width-1-2@s uk-width-1-4@m">
+<div class="uk-h2 uk-heading-bullet uk-text-muted uk-margin-small">        Hablemos!    </div><div class="uk-panel uk-text-muted uk-margin-small" id="footer#2">Queremos conocer tus inquietudes y que sepas un poco más sobre nosotros.</div>
+<div id="footer#3" class="uk-margin-remove-vertical uk-text-left">
+<a class="el-content uk-button uk-button-default uk-flex-inline uk-flex-center uk-flex-middle" href="/contacto">
+<span class="uk-margin-small-right" uk-icon="commenting"></span>    
+        Deja un mensaje    
+    
+</a>
+</div>
+</div></div><div class="uk-grid tm-grid-expand uk-grid-collapse uk-margin-remove-vertical" uk-grid>
+<div class="uk-grid-item-match uk-width-1-3@m">
+<div class="uk-tile-secondary uk-tile  uk-tile-small">
+</div>
+</div>
+<div class="uk-grid-item-match uk-width-1-3@m">
+<div class="uk-tile-secondary uk-tile  uk-tile-small">
+<div class="uk-panel uk-text-small uk-margin uk-text-center@m uk-text-center" id="footer#5"><a href="/politica-de-privacidad/">Política de Privacidad.</a>
+<br/>
+<a href="/descargo-de-responsabilidad" >Descargo de responsabilidad</a>
+<br/>
+<a href="/descargo-de-responsabilidad#afiliados">Enlaces de afiliados</a>
+</div>
+</div>
+</div>
+<div class="uk-grid-item-match uk-width-1-3@m">
+<div class="uk-tile-secondary uk-tile  uk-tile-small">
+</div>
+</div></div>
+</div> </footer>
+</div>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de41564defd9d7bae6f447ae7197887ed8ce96.js" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=" defer></script>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de41563b620036f79e187800b816ec6b8979d2.js" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=" defer></script>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de415682cffe5eba16d69c953d8a21544438e4.js" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=" defer></script>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de41569e4624e65692952a9f64528bfe5b3f73.js" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=" defer></script>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de4156bff7d3016899a64759fe40ee4365a437.js" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=" defer></script>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de41567ff8daf89450a3767c38f382c6956400.js" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY=" defer></script>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de4156f12a8dcabd59f3dcf08b136809caabc2.js" defer></script>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de41561111fec90bf30e656391e7d1d3bee870.js" defer></script>
+<script src="/media/com_jchoptimize/cache/js/674f51f5f65580efc8cb8a4953de41561111fec90bf30e656391e7d1d3bee870.js" defer></script>
+<script src="/media/system/js/keepalive.min.js?08e025" type="module" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY="></script>
+<script src="/media/vendor/awesomplete/js/awesomplete.min.js?1.1.7" defer nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY="></script>
+<script src="/media/com_finder/js/finder.min.js?755761" type="module" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY="></script>
+<script src="/media/system/js/messages.min.js?9a4811" type="module" nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY="></script>
+<script src="/templates/yootheme/packages/theme-analytics/app/analytics.min.js?4.5.32" defer nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY="></script>
+<script src="/templates/yootheme/packages/theme-cookie/app/cookie.min.js?4.5.32" defer nonce="NTY2ZGNhZGYxZDY4MWVmODA0ZjAwNjQwMGUxY2EzZGJmMzViZWRmYTJhYWYyZDIwZmMyN2E3ODkyNWQ4YmQxMDc3NzQ3Yjk0YWQ1ODZlM2I4OTVjMWNlZTk4NDY0ZGE3NjYyZjM2Zjg1N2U1Yzk4OWJjYmIzMGZjYzFjZDE4ZDY="></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-03CKSFCZWJ"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9348852252050886" crossorigin defer></script>
+<script type='module'>
+const updateHits=async()=>{const response=await fetch('https://lilacstrategy.com/index.php?option=com_ajax&format=json&plugin=updatehits&hitoption=com_content&hitview=article&hitid=43');
+if(response.ok){const result=await response.json();return Promise.resolve(result);}}
+updateHits().then(data=>{console.log(data.data[0]);});
+</script>
+</body>
+</html>

@@ -35,7 +35,7 @@
     min y max: para tipo numero, define el rango.
     pattern: expresiones regulares.
     
-    <textarea>: Para insertar multiples de lineas de texto.  Atributosrows y col.
+    <textarea>: Para insertar multiples de lineas de texto.  Atributos rows y col.
     <select>: Lista de opciones. Las opciones se definen como <opcion></opcion>
     <button>(especificar el tipo de boton):boton. type=submit, reset, button.
     <fieldset>: agrupas (literalmente) los elementos del form.
@@ -67,10 +67,10 @@
         <label for="genero">Género:</label><br>
         <input type="radio" id="genero" name="genero">Hombre
         <input type="radio" id="genero" name="genero">Mujer
-        <input type="radio" id="genero" name="gener">Otro
+        <input type="radio" id="genero" name="genero">Otro
         <br>
         <label for="tel">Teléfono:</label>
-        <input type="tel" id="tel" name="tel" placeholder="55555555" pattern="[0-9]"><br>
+        <input type="tel" id="tel" name="tel" placeholder="55555555" pattern="[0-9]{10}"><br>
         <label for="edad">Edad:</label>
         <input type="number" id="edad" name="edad" placeholder="18" min="18" max="30"><br>
         <label for="sem">¿Semestre que cursas?</label>

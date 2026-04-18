@@ -1,0 +1,32 @@
+Imágenes:
+<img src="ruta/de/tu/imagen.jpg" alt="Descripción de la imagen" width="600">
+•	src: La ubicación de tu archivo.
+•	alt: Texto alternativo. Es vital para el SEO y para personas con discapacidad visual. No lo ignores.
+•	width/height: Para definir el tamaño (aunque lo ideal es hacerlo con CSS).
+Formatos:
+•	WebP: El rey actual. Ofrece una compresión increíble sin perder calidad. Úsalo siempre que puedas.
+•	SVG: Para logos e iconos. No se pixelan nunca porque son vectores.
+•	JPG: Para fotografías complejas donde el peso de un PNG sería demasiado alto.
+•	PNG: Solo si necesitas transparencia.
+Atributos:
+•	loading="lazy": Este es oro puro. Hace que la imagen solo se cargue cuando el usuario hace scroll y está cerca de verla. Ahorra muchísimos datos.
+•	srcset: Permite darle al navegador varias opciones de la misma imagen en diferentes tamaños. El navegador elige la que mejor le quede a la pantalla del usuario.
+•	sizes: Complementa al srcset indicando cuánto espacio ocupará la imagen en diferentes diseños.
+Video
+<video width="640" height="360" controls poster="miniatura.jpg">
+  <source src="video.mp4" type="video/mp4">
+  <source src="video.webm" type="video/webm">
+  Tu navegador no soporta el elemento de video.
+</video>
+•	controls: Agrega el botón de play, volumen, etc. Sin esto, el video no se podrá reproducir a menos que pongas autoplay.
+•	poster: Una imagen que se muestra antes de darle play.
+•	<source>: Es mejor poner varios formatos por si el navegador no reconoce uno.
+Formato:
+•	MP4 (H.264): El estándar universal. Funciona en todos lados.
+•	WebM: La alternativa de código abierto, muy ligera y de gran calidad.
+Atributos:
+•	autoplay: El video arranca solo. Ojo: La mayoría de los navegadores bloquean el sonido si usas esto, así que casi siempre debe ir con muted.
+•	muted: Silencia el video por defecto. Es obligatorio si quieres que el autoplay funcione.
+•	loop: Cuando el video termina, vuelve a empezar infinitamente (ideal para fondos tipo "hero" o banners).
+•	playsinline: Fundamental para iPhone. Evita que el video se abra en pantalla completa automáticamente y permite que se reproduzca dentro de tu diseño.
+•	preload: Le dice al navegador si debe descargar el video apenas cargue la página (auto), solo los metadatos (metadata), o nada hasta que le den play (none).

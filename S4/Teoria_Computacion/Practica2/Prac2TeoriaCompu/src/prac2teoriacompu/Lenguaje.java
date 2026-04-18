@@ -92,7 +92,6 @@ public class Lenguaje {
     
     public void cerraduraPositiva(int potencia){
         if(potencia<0) return;
-        int j=0;
         Set<String> resultadof = new LinkedHashSet<>();
         Set<String>[] resultado = new LinkedHashSet[potencia];
         for(int i=0; i<potencia; i++) resultado[i] = new LinkedHashSet<>();
@@ -139,7 +138,7 @@ public class Lenguaje {
     }
     
     public void reflexion(){
-        
+        this.potencia(-1);
     }
     
     

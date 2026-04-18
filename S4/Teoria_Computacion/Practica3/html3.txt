@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="">
+
+<head>
+    
+<meta http-equiv="Content-type" content="text/html; charset=utf-8">
+<meta http-equiv="X-UA-Compatible" content="chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+<title>Cómo crear una dirección de correo electrónico profesional</title>
+
+<meta name="description" content="Mejores prácticas para crear direcciones de correo electrónico y su importancia en la comunicación de empresa. Lo esencial y ventajas para tu red profesional.">
+
+
+    <link
+        rel="canonical"
+        href="https://sparkmailapp.com/es/blog/create-professional-email-address-format-examples"
+    />
+
+    <link
+        rel="alternate"
+        hreflang="x-default"
+        href="https://sparkmailapp.com/blog/create-professional-email-address-format-examples"
+    />
+
+    <link
+        rel="alternate"
+        hreflang="en"
+        href="https://sparkmailapp.com/blog/create-professional-email-address-format-examples"
+    />
+
+                                    
+            <link
+                rel="alternate"
+                hreflang="de"
+                href="https://sparkmailapp.com/de/blog/create-professional-email-address-format-examples"
+            />
+                    
+            <link
+                rel="alternate"
+                hreflang="es"
+                href="https://sparkmailapp.com/es/blog/create-professional-email-address-format-examples"
+            />
+                    
+            <link
+                rel="alternate"
+                hreflang="fr"
+                href="https://sparkmailapp.com/fr/blog/create-professional-email-address-format-examples"
+            />
+                    
+            <link
+                rel="alternate"
+                hreflang="it"
+                href="https://sparkmailapp.com/it/blog/create-professional-email-address-format-examples"
+            />
+                    
+            <link
+                rel="alternate"
+                hreflang="ja"
+                href="https://sparkmailapp.com/ja/blog/create-professional-email-address-format-examples"
+            />
+                    
+            <link
+                rel="alternate"
+                hreflang="pt"
+                href="https://sparkmailapp.com/pt/blog/create-professional-email-address-format-examples"
+            />
+                    
+            <link
+                rel="alternate"
+                hreflang="uk"
+                href="https://sparkmailapp.com/uk/blog/create-professional-email-address-format-examples"
+            />
+                    
+            <link
+                rel="alternate"
+                hreflang="zh"
+                href="https://sparkmailapp.com/zh/blog/create-professional-email-address-format-examples"
+            />
+            
+
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Spark" />
+
+<meta property="fb:app_id" content="2542706739290348"/>
+
+
+    <meta property="og:title" content="Cómo crear una dirección de correo electrónico profesional" />
+    <meta property="og:description" content="Descubre las mejores prácticas para las direcciones de correo electrónico y su importancia para la comunicación empresarial. Explora lo esencial y las ventajas para tu red profesional." />
+    <meta property="og:url" content="https://sparkmailapp.com/blog/create-professional-email-address-format-examples" />
+
+            <meta property="og:image" content="https://cdn-rdstaticassets.readdle.com/spark/Blog/create-professional-email-address-format-examples/professionnal-email.jpeg?1592587353009" />
+        <meta property="og:image:url" content="https://cdn-rdstaticassets.readdle.com/spark/Blog/create-professional-email-address-format-examples/professionnal-email.jpeg?1592587360590" />
+        <meta property="og:image:secure_url" content="https://cdn-rdstaticassets.readdle.com/spark/Blog/create-professional-email-address-format-examples/professionnal-email.jpeg?1592587363426" />
+    
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Cómo crear una dirección de correo electrónico profesional" />
+    <meta property="twitter:description" content="Descubre las mejores prácticas para las direcciones de correo electrónico y su importancia para la comunicación empresarial. Explora lo esencial y las ventajas para tu red profesional." />
+    <meta property="twitter:site" content="@Spark" />
+    <meta property="twitter:domain" content="sparkmailapp.com" />
+
+            <meta property="twitter:image:src" content="https://cdn-rdstaticassets.readdle.com/spark/Blog/create-professional-email-address-format-examples/professionnal-email.jpeg" />
+    
+
+
+<link rel="icon" type="image/x-icon" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-16x16.png?1770301849" />
+
+<link rel="icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-16x16.png?1770301849" sizes="16x16" />
+<link rel="icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-32x32.png?1770301849" sizes="32x32" />
+<link rel="icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-48x48.png?1770301849" sizes="48x48" />
+<link rel="icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-64x64.png?1770301849" sizes="64x64" />
+<link rel="icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-96x96.png?1770301849" sizes="96x96" />
+
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-57x57.png?1770301849" sizes="57x57" />
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-60x60.png?1770301849" sizes="60x60" />
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-72x72.png?1770301849" sizes="72x72" />
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-76x76.png?1770301849" sizes="76x76" />
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-114x114.png?1770301849" sizes="114x114" />
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-120x120.png?1770301849" sizes="120x120" />
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-144x144.png?1770301849" sizes="144x144" />
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-152x152.png?1770301849" sizes="152x152" />
+<link rel="apple-touch-icon" type="image/png" href="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/favicon-icons/spark-icon-180x180.png?1770301849" sizes="180x180" />
+<link rel="stylesheet" href="/css/cache/spark3/style_1776337241747.css?1776337243" type="text/css" />
+<link rel="stylesheet" href="/css/cache/spark3/blog_1776337241747.css?1776337267" type="text/css" />
+
+<!-- Cookie Scripts code -->
+    <script type="text/javascript" charset="UTF-8" src="//geo.cookie-script.com/s/a3e187820546213725314d60c3ac6ce9.js?country=gb-ch-id-is-il-jp-mx-no-li-kr-sg-br&region=eu"></script>
+
+    <script  type="text/javascript" src="/js/minimized/common/cookie-script.min.js?1776337241"></script>
+<!-- End of Cookie Scripts code --><!-- Google Tag Manager -->
+<script>
+    const platform = detectUserPlatform();
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {dataLayer.push(arguments);}
+    //Consent mode - connected with cookie script popup
+    gtag('consent', 'default', {
+        ad_storage: 'denied',
+        analytics_storage: 'denied',
+        wait_for_update: 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+
+    gtag('js', new Date());
+
+    gtag('set', {
+        'page_section': 'blog',
+        'page_name': 'create-professional-email-address-format-examples',
+        'page_route': '/blog/create-professional-email-address-format-examples',
+        'page_locale': 'es',
+        'ios_visit': platform === 'ios' ? 'yes' : 'no',
+        'mac_visit': platform === 'mac' ? 'yes' : 'no',
+        'web_version': 'spark3',
+        'event_platform': platform,
+                'utm_campaign': '',
+        'utm_source': 'none',
+        'utm_medium': 'direct',
+    });
+
+    gtag('event', 'ev_page_view', {'event_action': 'view'})
+
+    function detectUserPlatform() {
+        const userAgent = window.navigator.userAgent.toLowerCase();
+
+        if (userAgent.indexOf('iphone') !== -1 || userAgent.indexOf('ipod') !== -1 || userAgent.indexOf('ipad') !== -1) {
+            return 'ios';
+        } else if (userAgent.indexOf('macintosh') > -1) {
+            try {
+                document.createEvent('TouchEvent');
+                return 'ios';
+            } catch (e) {
+                return 'mac';
+            }
+        } else if (userAgent.indexOf('windows') !== -1) {
+            return 'windows';
+        } else if (userAgent.indexOf('android') !== -1) {
+            return 'android';
+        }
+
+        return 'unknown';
+    }
+    //end
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer', 'GTM-TR9K2WV');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Meta Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1310454336886719');
+    fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+               src="https://www.facebook.com/tr?id=1310454336886719&ev=PageView&noscript=1"
+    /></noscript>
+<!-- End Meta Pixel Code -->
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://sparkmailapp.com/es/blog/create-professional-email-address-format-examples#article",
+        "headline": "Cómo crear una dirección de correo electrónico profesional",
+        "description": "Mejores prácticas para crear direcciones de correo electrónico y su importancia en la comunicación de empresa. Lo esencial y ventajas para tu red profesional.",
+        "image": "https://cdn-rdstaticassets.readdle.com/spark/Blog/create-professional-email-address-format-examples/professionnal-email.jpeg",
+        "url": "https://sparkmailapp.com/es/blog/create-professional-email-address-format-examples",
+        "author": {
+            "@type": "Person",
+            "name": "The Readdle Team"
+        },
+        "inLanguage": "es",
+        "datePublished": "2023-11-27T00:00:00+01:00"
+    }
+</script></head>
+
+
+<body class="es bf-counter" onload="preparePage('blogCreateprofessionalemailaddressformatexamples')" data-section="blog" data-full-page-name="blogCreateprofessionalemailaddressformatexamples">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-TR9K2WV"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="body blogCreateprofessionalemailaddressformatexamples-page">
+    
+<div id="fade" class="trans_overlay">
+    <div id="dark" class="black_overlay"></div>
+    <div id="light" class="white_content"></div>
+</div>
+
+<div class="wistia-overlay"></div>
+
+<div class="circle-preloader"></div>
+
+<div id="cookieScriptAditionalData" data-accept-necessary-btn-text="Aceptar solo<br>cookies necesarias"></div>
+
+    
+    
+
+    <header class="top-menu common-top-menu ">
+        <!--region AI Assistant Promo Banner-->
+    <aside class="ai-assistant-banner">
+        <a href="/es/features/ai-assistant">
+            <p class="text"><span>Nuevo</span> Conoce a tu asistente de IA.</p>
+            <p class="btn-text"><span>Más información</span></p>
+        </a>
+    </aside>
+<!--endregion-->
+        <div class="menu">
+            <div class="container">
+                <a href="#main-content" class="skip-to-main-content-link">Ir al contenido principal</a>
+                <nav class="menu_container">
+                    <div class="desktop-menu-item">
+                        <a
+                            class="product-choice"
+                            title="Spark"
+                            aria-label="Spark"
+                            href="/es/"
+                        >
+                            <span></span>
+                        </a>
+                    </div>
+                    <ul id="header-menu" class="header-menu collapsible-mobile-menu">
+                        <li>
+                            <span data-toggle="featuresDropdown" class="dropdown_link" tabindex="0">Características</span>
+
+                            <ul id="featuresDropdown" class="dropdown_block inactive level_2">
+                                <li class="all-link">
+                                    <a href="/es/features" title="Todas las características">
+                                        <span class="name">Todas las características</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/integrations" title="Integraciones">
+                                        <span class="name">Integraciones</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/spark-ai" title="Spark +AI">
+                                        <span class="name">Spark +AI</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/ai-assistant" title="Asistente de IA">
+                                        <span class="name">Asistente de IA</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/calendar-and-meeting-notes" title="Calendario y Notas de reunión">
+                                        <span class="name">Calendario y Notas de reunión</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/home-screen" title="Pantalla de inicio">
+                                        <span class="name">Pantalla de inicio</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/smart_inbox" title="Smart Inbox">
+                                        <span class="name">Smart Inbox</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/gatekeeper" title="Gatekeeper">
+                                        <span class="name">Gatekeeper</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/snooze" title="Posponer correos">
+                                        <span class="name">Posponer correos</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/send_later" title="Enviar más tarde">
+                                        <span class="name">Enviar más tarde</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/reminders" title="Recordatorio de seguimiento">
+                                        <span class="name">Recordatorio de seguimiento</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/signatures" title="Firmas de correo electrónico">
+                                        <span class="name">Firmas de correo electrónico</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/features/newsletter-notifications">
+                                        Boletines y notificaciones                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="/es/teams" title="Equipos">
+                                <span>Equipos</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="/es/pricing" title="Precio">
+                                <span>Precio</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <span data-toggle="resourcesDropdown" class="dropdown_link" tabindex="0">Recursos</span>
+
+                            <ul id="resourcesDropdown" class="dropdown_block inactive level_2">
+                                <li>
+                                    <a href="/es/blog" title="Blog">
+                                        <span class="name">Blog</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/how-to" title="Tutoriales">
+                                        <span class="name">Tutoriales</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/help" target="_blank" title="Centro de ayuda">
+                                        <span class="name">Centro de ayuda</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/about" title="Acerca de nosotros">
+                                        <span class="name">Acerca de nosotros</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/email-templates" title="Plantillas de correo">
+                                        <span class="name">Plantillas de correo</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/windows" title="Spark para Windows">
+                                        <span class="name">Spark para Windows</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/es/case-study" title="Casos de éxito">
+                                        <span class="name">Casos de éxito</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="top-menu-right">
+                    
+<a
+    href="/es/pricing"
+    class="btn buy-now  btn-blue"
+    onclick="sendGA4Event('ev_buy_now', {'event_action': 'click', 'event_label': 'top'}); sendAmplitudeEvent('Buy Now Clicked', {});"
+>
+    Comprar ahora</a>                </div>
+
+                <div class="burger-button top-toogle-menu-btn" data-menu="header-menu" aria-label="Alternar menú principal" role="button" tabindex="0">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="wrap">
+        <section class="content-block blog-post">
+    <div class="container">
+        <div class="content">
+
+            <aside class="post-share">
+                <p>Share</p>
+                <a class="post-share-btn facebook" target="_blank" href="https://www.facebook.com/sharer.php?t=C%C3%B3mo+crear+una+direcci%C3%B3n+de+correo+electr%C3%B3nico+profesional&s=Descubre+las+mejores+pr%C3%A1cticas+para+las+direcciones+de+correo+electr%C3%B3nico+y+su+importancia+para+la+comunicaci%C3%B3n+empresarial.+Explora+lo+esencial+y+las+ventajas+para+tu+red+profesional.&u=https%3A%2F%2Fsparkmailapp.com%2Fblog%2Fcreate-professional-email-address-format-examples">
+                    <img src="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/blog/share_facebook.svg?1770301849" alt="Compartir en Facebook" />
+                </a>
+                <a class="post-share-btn twitter" target="_blank" href="https://twitter.com/intent/tweet?original_referer=https%3A%2F%2Fsparkmailapp.com%2Fblog%2Fcreate-professional-email-address-format-examples&source=tweetbutton&text=%22C%C3%B3mo+crear+una+direcci%C3%B3n+de+correo+electr%C3%B3nico+profesional%22+by+%40Readdle&url=https%3A%2F%2Fsparkmailapp.com%2Fblog%2Fcreate-professional-email-address-format-examples">
+                    <img src="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/blog/share_twitter.svg?1770301849" alt="Compartir en X" />
+                </a>
+                <a class="post-share-btn linkedin" rel="nofollow" href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fsparkmailapp.com%2Fblog%2Fcreate-professional-email-address-format-examples">
+                    <img src="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/blog/share_linkedin.svg?1770301849" alt="Compartir en LinkedIn">
+                </a>
+
+                <p>RSS</p>
+                <a class="post-share-btn rss" target="_blank" href="https://sparkmailapp.com/blog/rss">
+                    <img src="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/blog/rss.svg?1770301849" alt="Abrir fuente RSS" />
+                </a>
+            </aside>
+
+            <h1>Cómo crear una dirección de correo electrónico profesional</h1>
+
+            <div class="post-info">
+                <p class="pub-date">Nov 27, 2023</p>
+                <p class="views">725833</p>
+            </div>
+
+                            <img class="post-cover" src="https://cdn-rdstaticassets.readdle.com/spark/Blog/create-professional-email-address-format-examples/professionnal-email.jpeg" width="800" height="450" role="presentation" alt=""/>
+            
+            <div class="post-content text-page">
+                <div class="content">
+                    <p>Una dirección de correo electrónico es la forma más fundamental de tu identidad en Internet. Es tu puerta personal al mundo, que te permite enviar y recibir comunicaciones, crear una cuenta en varios sitios web o apps, recibir boletines de fuentes interesantes y solicitar trabajo.<br><br>Es bastante común ver<strong><i>interesantes</i></strong><i></i>direcciones de correo electrónico que se crearon hace varios años, cuando los usuarios estaban en el instituto o en la universidad, como "<strong>cooldude86@aol.com</strong>", "<strong>crazypunkmaster999@yahoo.ca</strong>" o "<strong>anna2cute@msn.com</strong>". Sin embargo, estas identidades son una pésima idea cuando utilizas tu cuenta de correo electrónico para algo remotamente profesional. Si estás buscando trabajo, dirigiendo un negocio o creando una red de contactos, necesitas una dirección de correo electrónico profesional. <p>Una buena cuenta de correo electrónico profesional utilizada en un currículum o en una tarjeta de visita causa un buen impacto sin sobresalir como un adefesio. Aunque no hay ninguna ley que te impida utilizar tu cuenta de correo electrónico del instituto, es casi seguro que te hará más mal que bien y es muy probable que los reclutadores y directores de recursos humanos la descarten. En este artículo, te explicaremos en qué consiste un buen formato de dirección de correo electrónico profesional y también te daremos algunas ideas y ejemplos de cómo crear una dirección de correo electrónico profesional. <h2>¿Cómo crear una dirección de correo electrónico profesional?</h2> <p>Hoy en día existen varios proveedores de servicios de correo electrónico en Internet que te permitirán registrarte para obtener una dirección de correo electrónico profesional. Aunque puedes crear una cuenta de correo electrónico profesional en servicios como Gmail, iCloud, Outlook y Yahoo, también hay otras opciones fantásticas como <a href="https://www.fastmail.com" rel="nofollow" target="_blank">FastMail</a>, <a href="https://www.proton.me/mail" rel="nofollow" target="_blank">ProtonMail</a> o <a href="https://www.zoho.com/mail" rel="nofollow" target="_blank">Zoho Mail</a>. <br><br>Muchos de estos proveedores de servicios de correo ofrecen planes de pago que permiten utilizar un nombre de dominio personalizado, lo que resulta especialmente útil cuando diriges tu propio negocio. Utilizar una dirección de correo profesional con un nombre de dominio personalizado da a tu empresa mucha más influencia. Desplázate un poco hacia abajo para leer más sobre <a href="#customdomain">utilizar un dominio personalizado para una dirección de correo electrónico profesional</a>. <p>Por desgracia, en Internet hay varios miles de millones de personas conectadas. Esto hace que sea muy difícil conseguir una dirección de correo electrónico profesional de tu elección. Hoy en día, es casi imposible conseguir una dirección de correo electrónico con el formato nombre.apellidos@dominio.tld. Si estás atrapado en el mismo barco, aquí tienes algunas formas diferentes de conseguir una cuenta de correo electrónico que parezca profesional. <h2>Consejos para crear una dirección de correo electrónico profesional</h2> <p>Aunque crear una dirección de correo electrónico profesional no es una tarea difícil, hay algunas cosas que debes tener en cuenta: <ol><li><strong>Mantenla corta</strong> — No hagas que tu dirección de correo electrónico profesional sea demasiado larga. Si tienes un nombre muy largo, utiliza una versión más corta que sea fácil de recordar. <li><strong>Haz que sea pronunciable</strong> — Habrá ocasiones en las que tendrás que leer tu dirección de correo electrónico en voz alta a alguien, ya sea por teléfono o en persona, por lo que debes intentar que tu dirección de correo profesional sea lo más pronunciable posible.&nbsp; <li><strong>Evita los diacríticos</strong> — Aunque la ortografía de tu nombre completo utilice un <a href="https://en.wikipedia.org/wiki/Diacritic" target="_blank">diacrítico</a> o acentos, debes evitar utilizarlos en tu dirección de correo electrónico.</ol> <h2>Formato de dirección de correo electrónico profesional</h2> <p>La forma más estándar y recomendada de una dirección de correo electrónico profesional es, por supuesto, el formato nombre.apellidos@dominio.tld. Pero hay otras formas de conseguir una dirección de correo electrónico profesional, como por ejemplo: <ul><li>inicialnombre.apellidos.dominio.tld<li>inicialnombreapellidos@dominio.tld<li>nombre.inicialapellidos@domain.tld<li>nombreinicialapellidos@dominio.tld <li>nombre@dominio.tld <li>apellidos.nombre@dominio.tld</ul> <p>También puedes utilizar un guión bajo para separar los nombres, aunque actualmente se utiliza más el punto. En general, es mejor evitar los caracteres numéricos en tu dirección de correo electrónico profesional, pero puedes utilizarlos si la situación lo requiere.&nbsp; <h2>Ejemplos de direcciones de correo electrónico profesionales</h2><p>Aquí tienes algunos buenos ejemplos de direcciones de correo electrónico profesionales en las que puedes inspirarte. Aunque no hay un conjunto fijo de normas a seguir, se recomienda que sigas uno de estos formatos. Tomemos el ejemplo de dos personas imaginarias — <strong>Jason Smith</strong> y <strong>Jessica Graham-Cumming</strong>. <ul><li>jason.smith@dominio.tld <li>jasons@dominio.tld <li>jsmith@dominio.tld <li>smithj@dominio.tld</ul> <ul><li>jessicagrahamcumming@dominio.tld <li>jessica.gc@dominio.tld <li>j.grahamc@dominio.tld <li>jgcumming@dominio.tld</ul> <h2 id="customdomain">Utilizar un dominio personalizado para una dirección de correo electrónico de empresa</h2> <p>Si diriges un negocio de éxito o solo estás empezando con uno, se considera una buena idea utilizar un nombre de dominio personalizado para tu cuenta de correo electrónico. Un nombre de dominio personalizado infunde confianza a tus clientes potenciales en el sentido de que tu negocio va en serio y no es un anuncio improvisado.&nbsp; <p>Hay varios buenos proveedores de correo electrónico que ofrecen alojamiento de correo electrónico empresarial. La oferta G Suite de Google es posiblemente el servicio de correo electrónico empresarial más popular, junto con Office 365 de Microsoft, FastMail, Zoho Mail, etc. <p>Si tienes varios departamentos en tu empresa, el formato de tu dirección de correo electrónico empresarial será del tipo: <ul><li>ventas@nombreempresa.com <li>soporte@nombreempresa.com <li>rrhh@nombreempresa.com <li>trabajos@nombreempresa.com</ul> <p>Para las cuentas de correo electrónico de los empleados, solo hay que seguir uno de los siguientes formatos, igual que explicamos el formato de las direcciones de correo electrónico profesionales <ul><li>nombre.apellidos@nombreempresa.com<li>apellidonombre@nombreempresa.com <li>nombre@nombreempresa.com</ul> <p>Sin embargo, si tienes una pequeña empresa y no necesitas una gran cantidad de cuentas de correo electrónico, te recomendamos que solo configures hola@empresa.com, que puede utilizarse como cuenta de correo electrónico polivalente para consultas generales, consultas de ventas, correos electrónicos de asistencia, etc. "Hola" es un saludo universalmente reconocido y funciona bien aquí. <p>Una vez que dispongas de una dirección de correo electrónico profesional, puedes empezar a utilizarla en todo su potencial con la app Spark <a href="https://play.google.com/store/apps/details?id=com.readdle.spark&amp;hl=en" target="_blank">email</a>&nbsp;- que actúa como un hogar para gestionar múltiples cuentas de correo electrónico personales y de trabajo.<p><a href="https://sparkmailapp.com/downloads" onclick="sendGA4Event('ev_free_download', {'event_action': 'click', 'event_label': 'body'});" target="_blank"><strong>Descarga Spark gratis</strong></a> y cambia a la mejor experiencia de correo electrónico. Si diriges una empresa con dos o más personas, consulta <a href="https://sparkmailapp.com/teams" target="_blank">Spark para Equipos</a>.                </div>
+            </div>
+
+                            <div class="text-right">
+                    <p class="author">
+                                                    <img src="https://cdn-rdstaticassets.readdle.com/readdle/Blog/authors/7ca86333a047700abb930d36fe12b929.webp" role="presentation" alt="" />
+                                                The Readdle Team                    </p>
+                </div>
+            
+            <div class="post-content">
+                <div class="cta-banner">
+    <img src="https://cdn-rdstaticassets.readdle.com/assets/spark/spark3/common/products-icons/spark-alt.svg?1770301849"
+         width="70" height="70" class="inline"
+         alt="Spark"
+    >
+
+    <div class="text-content">
+        <h4>Correo. Inteligente. Eficaz.</h4>
+        <p>Correo electrónico rápido y multiplataforma diseñado para filtrar el ruido.</p>
+    </div>
+
+    <div class="download-block">
+        
+<a
+    href="/es/download"
+    class="btn free-download  btn-blue"
+    onclick="sendGA4Event('ev_free_download', {'event_action': 'click', 'event_label': 'body'}); sendAmplitudeEvent('Free Download Clicked', {'ElementPosition' : 'CTA simple banner'});"
+    target="_blank"
+>
+    Descargar</a>
+    </div>
+</div>            </div>
+
+            <hr class="separator" />
+
+                            <div class="more-posts">
+                    <h3>Lecturas imprescindibles</h3>
+
+                                                                        <a
+                              class="single-post"
+                              href="/es/blog/spark-ai-email-assistant"
+                              onclick="sendAmplitudeEvent('Element Clicked', {'ElementName' : 'Must reads - spark-ai-email-assistant'});"
+                            >
+                                <div class="lazy-img-block lazy-loader">
+                                    <img
+                                        class="cover lazy"
+                                        id="spark-ai-email-assistant-must"
+                                        data-src="https://cdn-rdstaticassets.readdle.com/spark/Blog/spark-ai-email-assistant/Meeting Assistant .jpg"
+                                        width="257" height="145"
+                                        role="presentation"
+                                        alt=""
+                                    />
+                                </div>
+
+                                <p class="post-title">Cómo funciona Spark +AI como asistente personal de correo</p>
+                                <p class="post-views">18634</p>
+                            </a>
+                                                                                                <a
+                              class="single-post"
+                              href="/es/blog/expanding-beyond-email"
+                              onclick="sendAmplitudeEvent('Element Clicked', {'ElementName' : 'Must reads - expanding-beyond-email'});"
+                            >
+                                <div class="lazy-img-block lazy-loader">
+                                    <img
+                                        class="cover lazy"
+                                        id="expanding-beyond-email-must"
+                                        data-src="https://cdn-rdstaticassets.readdle.com/spark/Blog/expanding-beyond-email/cover 13.1-min.jpg"
+                                        width="257" height="145"
+                                        role="presentation"
+                                        alt=""
+                                    />
+                                </div>
+
+                                <p class="post-title">Spark expande tu correo con un calendario y notas de reunión</p>
+                                <p class="post-views">21683</p>
+                            </a>
+                                                            </div>
+            
+            <form class="in-touch text-center">
+                <p class="title">Mejora con el correo</p>
+                <p class="text">Consejos eficaces sobre correos empresariales directamente en tu buzón cada mes 🚀</p>
+                <div class="form-container">
+                    <input class="post-email" name="email" type="email" value="" aria-label="Correo" placeholder="nombre@correo.com"/>
+                    <button class="button post-submit">Suscribirse</button>
+                </div>
+
+                <p class="success hidden">¡Gracias!</p>
+                <p class="privacy-agreement">Al hacer clic en <strong>"Suscribirse"</strong> acepto la <<a href="/legal/privacy-web" target="_blank">Política de privacidad</a>.</p>
+            </form>
+        </div>
+    </div>
+</section>    </main>
+
+    
+    
+    <footer class="footer white">
+        <div class="container">
+            <nav class="footer-top-block">
+                <div class="content-wrapper">
+    <div class="content-row">
+        <div class="footer-menu">
+            <h3><span>Características</span></h3>
+
+            <ul class="menu-container menu-2">
+                <li>
+                    <a href="/es/features/integrations" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_integrations'});">
+                        Integraciones                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/spark-ai" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_spark-ai'});">
+                        Spark +AI                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/ai-assistant" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_ai-assistant'});">
+                        Asistente de IA                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/calendar-and-meeting-notes" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_calendar-and-meeting-notes'});">
+                        Calendario y Notas de reunión                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/home-screen" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_home-screen'});">
+                        Pantalla de inicio                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/smart_inbox" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_smart-inbox'});">
+                        Smart Inbox                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/gatekeeper" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_gatekeeper'});">
+                        Gatekeeper                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/priority-email" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_priority-email'});">
+                        Correo prioritario                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/snooze" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_snooze'});">
+                        Posponer correos                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/send_later" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_send-later'});">
+                        Enviar más tarde                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/reminders" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_reminders'});">
+                        Recordatorio de seguimiento                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/signatures" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_signatures'});">
+                        Firmas de correo electrónico                    </a>
+                </li>
+                <li>
+                    <a href="/es/features/smart_notifications" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_features_smart-notifications'});">
+                        Notificaciones Inteligentes                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-menu">
+            <h3><span>Tutoriales</span></h3>
+
+            <ul class="menu-container">
+                <li><a href="/es/how-to" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_index'});">Todos los tutoriales</a></li>
+                <li><a href="/es/add-account-mac" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_add-account-mac'});">Add Mail Account to Mac</a></li>
+                <li><a href="/es/add-account-ios" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_add-account-ios'});">Add Mail Account to iOS</a></li>
+                <li><a href="/es/how-to-delete-emails-mac" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_delete-emails-mac'});">Borrar correos (Mac)</a></li>
+                <li><a href="/es/how-to-replace-email-mac" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_replace-email-mac'});">Reemplazar correos (Mac)</a></li>
+                <li><a href="/es/how-to-delete-emails-ios" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_delete-emails-ios'});">Borrar correos (iOS)</a></li>
+                <li><a href="/es/how-to-attach-emails-ios" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_attach-emails-ios'});">Adjuntar correos (iOS)</a></li>
+                <li><a href="/es/how-to-replace-email-ios" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_replace-email-ios'});">Reemplazar correos (iOS)</a></li>
+                <li><a href="/es/how-to-block-emails-ios" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_how_to_block-email-ios'});">Bloquear correos (iOS)</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-menu">
+            <h3><span>Empresa</span></h3>
+
+            <ul class="menu-container">
+                <li><a href="/es/pricing" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_company_pricing'});">Precio</a></li>
+                <li><a href="/es/blog" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_company_blog'});">Blog</a></li>
+                <li><a href="/es/about" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_company_about'});">Acerca de nosotros</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1wNvtRLh_QRfbzU_RRqiTRO2olo7yjvKG" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_company_media-kit'});" target="_blank">Kit de prensa</a></li>
+                <li><a href="/help" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_company_help'});">Centro de ayuda</a></li>
+                <li class="top-divider">
+                    <a href="/es/spark2" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_company_spark2'});">Sitio web Spark 2</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-menu">
+            <h3><span>Legal</span></h3>
+
+            <ul class="menu-container">
+                <li><a href="/legal/privacy-web" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_legal_privacy-web'});" rel="nofollow" target="_blank">Política de privacidad - Web</a></li>
+                <li><a href="/es/legal/privacy-app" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_legal_privacy-app'});" rel="nofollow" target="_blank">Política de privacidad - App</a></li>
+                <li><a href="/es/legal/terms" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_legal_terms'});" rel="nofollow" target="_blank">Condiciones del servicio</a></li>
+                <li><a href="/legal/cookie-policy" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_legal_cookie-policy'});" rel="nofollow" target="_blank">Política de cookies</a></li>
+                <li><a href="/legal/data-processing-agreement" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_legal_data-processing-agreement'});" rel="nofollow" target="_blank">Data Processing Agreement</a></li>
+                <li><a href="/legal/responsible-disclosure" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_legal_responsible-disclosure'});" rel="nofollow" target="_blank">Declaración responsable</a></li>
+                <li><a href="/legal/accessibility" onclick="sendGA4Event('ev_footer_click', {'event_action': 'click', 'event_label': 'footer_link_legal_accessibility'});" rel="nofollow" target="_blank">Declaración de accesibilidad</a></li>
+            </ul>
+        </div>
+    </div>
+            <div class="content-row">
+            <div class="footer-menu horizontal">
+                <h3><span>Idiomas</span></h3>
+                <ul class="menu-container">
+                                            <li>
+                                                            <a class="" href="/blog/create-professional-email-address-format-examples" title="English">
+                                                            English                            </a>
+                        </li>
+                                            <li>
+                                                            <a class="" href="/de/blog/create-professional-email-address-format-examples" title="Deutsch">
+                                                            Deutsch                            </a>
+                        </li>
+                                            <li>
+                                                            <a class="active" href="/es/blog/create-professional-email-address-format-examples" title="Español">
+                                                            Español                            </a>
+                        </li>
+                                            <li>
+                                                            <a class="" href="/fr/blog/create-professional-email-address-format-examples" title="Français">
+                                                            Français                            </a>
+                        </li>
+                                            <li>
+                                                            <a class="" href="/it/blog/create-professional-email-address-format-examples" title="Italiano">
+                                                            Italiano                            </a>
+                        </li>
+                                            <li>
+                                                            <a class="" href="/ja/blog/create-professional-email-address-format-examples" title="日本語">
+                                                            日本語                            </a>
+                        </li>
+                                            <li>
+                                                            <a class="" href="/pt/blog/create-professional-email-address-format-examples" title="Português">
+                                                            Português                            </a>
+                        </li>
+                                            <li>
+                                                            <a class="" href="/uk/blog/create-professional-email-address-format-examples" title="Українська">
+                                                            Українська                            </a>
+                        </li>
+                                            <li>
+                                                            <a class="" href="/zh/blog/create-professional-email-address-format-examples" title="简体中文">
+                                                            简体中文                            </a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+                <div class="right-block">
+                    <a href="https://readdle.com/" class="footer-logo" aria-label="Readdle"></a>
+                    <div class="footer-social">
+                        <a href="https://facebook.com/Readdle" class="fb" onclick="sendGA4Event('ev_social_click', {'event_action': 'click', 'event_label': 'footer_social_fb'});" target="_blank" rel="nofollow" aria-label="Facebook"></a>
+                        <a href="https://x.com/SparkMailApp" class="twitter" onclick="sendGA4Event('ev_social_click', {'event_action': 'click', 'event_label': 'footer_social_x'});" target="_blank" rel="nofollow" aria-label="X"></a>
+                        <a href="https://www.instagram.com/Readdle/" class="instagram" onclick="sendGA4Event('ev_social_click', {'event_action': 'click', 'event_label': 'footer_social_ig'});" target="_blank" rel="nofollow" aria-label="Instagram"></a>
+                        <a href="https://www.youtube.com/user/ReaddleLive/videos" class="youtube" onclick="sendGA4Event('ev_social_click', {'event_action': 'click', 'event_label': 'footer_social_yt'});" target="_blank" rel="nofollow" aria-label="YouTube"></a>
+                        <a href="https://www.linkedin.com/showcase/spark-mail/" class="linkedin" onclick="sendGA4Event('ev_social_click', {'event_action': 'click', 'event_label': 'footer_social_li'});" target="_blank" rel="nofollow" aria-label="LinkedIn"></a>
+                    </div>
+                </div>
+            </nav>
+            <div class="footer-bottom-block">
+                <div class="copyright">
+                    Copyright © 2007 - 2026 Spark Mail Limited.<br>
+                    <p class="info-text">Apple, los logotipos de Apple, MacBook, iPad, iPhone, Apple Watch y Apple Vision Pro son marcas comerciales de Apple Inc. registradas en EE.UU. y otros países. App Store y Mac App Store son marcas de servicio de Apple Inc. registradas en EE.UU. y otros países.</p>
+                </div>
+
+                <div class="terms-privacy">
+                    <a href="/es/legal/terms" target="_blank" rel="nofollow">Condiciones del servicio</a>
+                    <div class="divider"></div>
+                    <a href="/legal/privacy-web" target="_blank" rel="nofollow">Política de privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="https://fast.wistia.com/assets/external/E-v1.js" async></script><script  type="text/javascript" src="/js/cache/spark3/blog.min_1776337241745.js?1776337267"></script>
+
+<script>
+    window.page_vars = {
+        section: 'blog',
+        page: 'create-professional-email-address-format-examples',
+        isMobileDevice: !!(('ontouchstart' in window || navigator.maxTouchPoints) && ($(window).width() <= 1366))
+    };
+</script>
+<script src="https://cdn.amplitude.com/script/90b9f99de09deb9b4818d99f457739f4.js"></script>
+
+<!-- Amplitude Code -->
+<script type="text/javascript">
+    window.amplitude.init(
+        "90b9f99de09deb9b4818d99f457739f4",
+        {
+            autocapture: false
+        }
+    );
+
+    window.addEventListener('pagehide', () => {
+        amplitude.setTransport('beacon')
+        amplitude.flush()
+    });
+
+    amplitude.setSessionId(1776393502798);
+    amplitude.setDeviceId("5e3e37f3-0f5c-4688-99f9-76d0d8f90959-1776393502798R");
+
+    var identify = new amplitude.Identify();
+    identify.set('Identity', 'Set');
+
+    var userProperties = {};
+
+    
+    var eventProperties = {
+        PageUrl:        "/blog/create-professional-email-address-format-examples",
+        PageName:       "create-professional-email-address-format-examples",
+        PageSection:    "blog",
+        SiteVersion:    "",
+        DevicePlatform: "windows",
+        Locale:         "es",
+        Lang:           "Español",
+        Source:         'web'
+    };
+
+    amplitude.identify(identify);
+</script>
+<!-- end Amplitude Code -->
+
+<!-- Tailor AI Script -->
+<!-- END Tailor AI Script -->
+</div>
+
+</body>
+</html>

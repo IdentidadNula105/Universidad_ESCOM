@@ -1,0 +1,45 @@
+#contenedor{
+    width: 75%;
+    margin: auto;
+}
+
+.titulo1{
+    color: #284380;
+}
+
+.titulo2{
+    color: #69D2CD;
+}
+.tabla{
+    border: 2px solid black;
+    text-align: center;
+    color: black;
+}
+
+th, td{
+    border: 1px #0D0F36 dashed;
+}
+
+.encabezado{
+    background-color: #0D0F36;
+    color: white;
+}
+
+#fondo{ 
+    background-color: #F1F6CE;
+}
+
+.hora{
+    color: #294380 ;
+    font-weight: bold;
+}
+
+.libre{
+    background-color: #B9F1D6;
+}
+
+#imagen{
+    padding-top: 2rem;
+    display: block;
+    margin: auto;
+}
