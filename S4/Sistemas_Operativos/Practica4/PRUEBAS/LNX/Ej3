@@ -8,7 +8,7 @@ do case $i in
  esac
 done
 #
-for i in hola como estan todos
+for i in "hola como estan todos"
 do
  echo -n $i
  echo -n " "

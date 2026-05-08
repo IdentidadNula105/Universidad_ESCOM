@@ -444,7 +444,7 @@
 
             <div class="post-info">
                 <p class="pub-date">Nov 27, 2023</p>
-                <p class="views">725833</p>
+                <p class="views">726454</p>
             </div>
 
                             <img class="post-cover" src="https://cdn-rdstaticassets.readdle.com/spark/Blog/create-professional-email-address-format-examples/professionnal-email.jpeg" width="800" height="450" role="presentation" alt=""/>
@@ -506,7 +506,7 @@
                                 </div>
 
                                 <p class="post-title">Cómo funciona Spark +AI como asistente personal de correo</p>
-                                <p class="post-views">18634</p>
+                                <p class="post-views">18845</p>
                             </a>
                                                                                                 <a
                               class="single-post"
@@ -525,7 +525,7 @@
                                 </div>
 
                                 <p class="post-title">Spark expande tu correo con un calendario y notas de reunión</p>
-                                <p class="post-views">21683</p>
+                                <p class="post-views">21843</p>
                             </a>
                                                             </div>
             
@@ -750,8 +750,8 @@
         amplitude.flush()
     });
 
-    amplitude.setSessionId(1776393502798);
-    amplitude.setDeviceId("5e3e37f3-0f5c-4688-99f9-76d0d8f90959-1776393502798R");
+    amplitude.setSessionId(1776950797716);
+    amplitude.setDeviceId("724d9bdb-a3aa-410e-8c31-dd824e6332d0-1776950797716R");
 
     var identify = new amplitude.Identify();
     identify.set('Identity', 'Set');

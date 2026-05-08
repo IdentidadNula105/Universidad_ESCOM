@@ -1,7 +1,8 @@
-#Díaz Amaro Josué Ramsés 14/04/2026
-#Encontrar todos los correos, links y fechas de una página web, dada su URL y guardar los resultados en un archivo por URL
+#DAJR Y MPN 14/04/2026
+#Encontrar todos los correos, links y fechas de una página web, dada su URL y guardar los resultados en un archivo respectivo
 import requests
 import re
+import urllib
 
 def foundEmail(html):
     AlfMMG = r'[\w+\-]' 
@@ -94,17 +95,27 @@ def saveHtml(html, filename):
         f.write(html)
 
 def validarURL(url):
+    """
     try:
         r = requests.head(url, timeout=5) # El método HEAD es más rápido para validar
         return r.status_code < 400
     except:
         return False
+    """
+    req = urllib.request.Request(url)
+
+    try: 
+        urllib.request.urlopen(req)
+    except urllib.error.URLError as e:
+        print(e.reason)
+        return 0
+    return 1
 
 def extractURL(filename):
     URL = []
     with open(filename+'.txt', 'r', encoding="UTF-8") as f:
-        for i in range(3):
-            URL.append(f.readline().replace("\n", ""))
+        for i in f:
+            URL.append(i.replace("\n", ""))
     return URL
 
 def extractEmail(filename):
@@ -149,6 +160,7 @@ def main():
     dir = []
     html = []
     conf = 11
+    band = True
     
     Email = extractEmail('Correos')
     Link = extractLink('Links')
@@ -166,8 +178,14 @@ def main():
         dir.append(input("Tercera dirección URL: "))
     else: 
         dir = extractURL("URL")
+        
+    #Se omite la parte de validar los links, ya que requiere un poco mas que un simple True...
+    """
+    for i in dir:
+        band = band and validarURL(i)
+    """
     
-    if validarURL(dir[0]) and validarURL(dir[1]) and validarURL(dir[2]):
+    if band:
         print("Link's ingresados:")
         print(*dir, sep='\n')
         
@@ -194,6 +212,6 @@ def main():
         
         print("\nOperación exitosa.")
     else:
-        print("Algún link no fue válido.")
+        print("Algún link no fue válido o no hay conexión a la red.")
 
 main()
