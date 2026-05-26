@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otro ejemplo JQUERY</title>
+    <script src="JQUERY/jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#texto").click(function(){
+                alert("El texto es: " + $("#saludo").text());
+            });
+            $("#codigo").click(function(){
+                alert("El código que conforma el texto es: \n" + $("#saludo").html())
+            });
+        });
+    </script>
+    <style>
+        h2 em{
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="saludo">Feliz regreso a clases a todos los <em>alumnos.</em></h2>
+    <button id="texto">Ver texto</button>
+    <button id="codigo">Ver codigo</button>
+</body>
+</html>

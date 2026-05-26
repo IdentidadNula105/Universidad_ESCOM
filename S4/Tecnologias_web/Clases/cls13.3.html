@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <script src="JQUERY/jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#enviar").click(function(){
+                alert("Nombre: "+$("#name").val()+"\nBoleta: "+$("#bol").val())
+            });
+            $("#enviar").click(function(){
+                $(".nombre").hide();
+                $("#conf").html("<h2>¡Tu ejercicio es correcto!</h2>").css({"color":"green", "font-style":"italic", "font-weight":"bold"})
+            });
+        });
+    </script>
+</head>
+<body>
+    <h2>Utilizando el método val() de JQuery</h2>
+    <form id="formulario">
+        <fieldset>
+        <legend>Login</legend>
+        <p id="conf"></p>
+        <label for="name" class="nombre">Nombre: </label>
+        <input type="text" name="name" id="name" class="nombre" required>
+        <br>
+        <label for="bol">Boleta: </label>
+        <input type="text" name="bol" id="bol" required>
+        <br>
+        <label for="contra">Contraseña: </label>
+        <input type="password" name="contra" id="contra" required>
+        <br>
+        <button type="button" id="enviar">Enviar</button>
+        </fieldset>
+    </form>
+    
+</body>
+</html>

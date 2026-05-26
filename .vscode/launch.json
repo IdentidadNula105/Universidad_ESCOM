@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/diaza/Desktop/Universidad_ESCOM/S4/Teoria_Computacion/Practica4",
-      "program": "c:/Users/diaza/Desktop/Universidad_ESCOM/S4/Teoria_Computacion/Practica4/build/Debug/outDebug",
+      "cwd": "c:/Users/diaza/Desktop/Universidad_ESCOM/S4/Sistemas_Operativos/Practica6/LNX/REPORTE",
+      "program": "c:/Users/diaza/Desktop/Universidad_ESCOM/S4/Sistemas_Operativos/Practica6/LNX/REPORTE/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
