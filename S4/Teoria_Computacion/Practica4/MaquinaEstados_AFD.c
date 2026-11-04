@@ -207,7 +207,7 @@ int foundIndexAlf(Automata* Auto, char* Alf){
 
 //Manejo de cadenas
 char** strsplit(char* cad, char* delim, int* n){
-    char* token, *buffer, **substr, *aux;
+    char* token, *buffer, **substr;
     Nodo* Li, *p = NULL;
     int i;
     //printf("{%s, %s}", cad, delim);

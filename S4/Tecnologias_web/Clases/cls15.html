@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usando AJAX para el manejo de datos</title>
+    <script src="JQUERY/jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(
+        ()=>{
+            $("#login").on("submit", (ev)=>{
+                ev.preventDefault();
+                
+                let correo = $("#correo").val();
+                let passw = $("#passw").val();
+
+                //alert("Verificando datos del formulario: "+correo+" "+passw);
+
+                $.ajax({
+                    url:"cls15.php",
+                    method:"POST",
+                    cache: false,
+                    data: {correoA: correo, passA: passw},
+                    success: (respAJAX)=>{
+                        alert(respAJAX);
+                        //$("#resultado").text(respAJAX);
+                    }
+                });
+            });
+        }
+        );
+    </script>
+</head>
+<body>
+    <h1>Iniciar Sesión</h1>
+    <p id="resultado"></p>
+    <form id="login" method="post">
+        <label for="correo">Correo electrónico</label><br>
+        <input type="email" name="correo" id="correo"><br>
+        <label for="passw">Contraseña:</label><br>
+        <input type="password" name="passw" id="passw"><br>
+        <input type="submit" value="Enviar" id="enviar">
+    </form> 
+</body>
+</html>

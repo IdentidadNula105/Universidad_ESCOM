@@ -1,0 +1,297 @@
+
+Trama 1
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 3
+**Cabecera LLC**
+LLC de 3 bytes
+T-U, MMMMM=SABME, -p [15]
+
+Trama 2
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 3
+**Cabecera LLC**
+LLC de 3 bytes
+T-U, MMMMM=UA, -f
+
+Trama 3
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=0
+
+Trama 4
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=0
+
+Trama 5
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 18
+**Cabecera LLC**
+LLC de 18 bytes
+T-I, N(s)=0, N(r)=0
+
+Trama 6
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 18
+**Cabecera LLC**
+LLC de 18 bytes
+T-I, N(s)=0, N(r)=1
+
+Trama 7
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=1
+
+Trama 8
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=1
+
+Trama 9
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 172
+**Cabecera LLC**
+LLC de 172 bytes
+T-I, N(s)=1, N(r)=1
+
+Trama 10
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=2
+
+Trama 11
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 95
+**Cabecera LLC**
+LLC de 95 bytes
+T-I, N(s)=1, N(r)=2
+
+Trama 12
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=2
+
+Trama 13
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 145
+**Cabecera LLC**
+LLC de 145 bytes
+T-I, N(s)=2, N(r)=2
+
+Trama 14
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=3
+
+Trama 15
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 70
+**Cabecera LLC**
+LLC de 70 bytes
+T-I, N(s)=2, N(r)=3
+
+Trama 16
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=3
+
+Trama 17
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 126
+**Cabecera LLC**
+LLC de 126 bytes
+T-I, N(s)=3, N(r)=3
+
+Trama 18
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=4
+
+Trama 19
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=4
+
+Trama 20
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 126
+**Cabecera LLC**
+LLC de 126 bytes
+T-I, N(s)=4, N(r)=4
+
+Trama 21
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=5
+
+Trama 22
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=5
+
+Trama 23
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 18
+**Cabecera LLC**
+LLC de 18 bytes
+T-I, N(s)=5, N(r)=5
+
+Trama 24
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=6
+
+Trama 25
+** Cabecera Ethernet **
+MAC Destino: 3:0:0:0:0:1
+MAC Origen: 0:4:ac:44:4d:2
+Tamano: 139
+**Cabecera LLC**
+LLC de 139 bytes
+
+
+Trama 26
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 53
+**Cabecera LLC**
+LLC de 53 bytes
+T-I, N(s)=6, N(r)=5
+
+Trama 27
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 53
+**Cabecera LLC**
+LLC de 53 bytes
+T-I, N(s)=5, N(r)=7
+
+Trama 28
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 18
+**Cabecera LLC**
+LLC de 18 bytes
+T-I, N(s)=7, N(r)=6
+
+Trama 29
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=8
+
+Trama 30
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 18
+**Cabecera LLC**
+LLC de 18 bytes
+T-I, N(s)=8, N(r)=6
+
+Trama 31
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+**Cabecera LLC**
+LLC de 4 bytes
+T-S, SS=RR, N(r)=9
+
+Trama 32
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 3
+**Cabecera LLC**
+LLC de 3 bytes
+T-U, MMMMM=DISC, -p [8]
+
+Trama 33
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 3
+**Cabecera LLC**
+LLC de 3 bytes
+T-U, MMMMM=UA, -f

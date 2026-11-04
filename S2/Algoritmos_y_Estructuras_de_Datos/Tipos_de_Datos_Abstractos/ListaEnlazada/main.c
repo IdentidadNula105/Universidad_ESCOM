@@ -2,6 +2,8 @@
 /*
 Lastiosamente, esta clase fue de la que menos entendí, pero, las listas enlazadas son un tipo de dato en
 la cual se almacenan los datos de forma en que estos se enlazan.
+
+Eso crees?, ironicamente es la estructura que mas usas, gracias por tomarte tu tiempo.
 */
 
 #include <stdio.h>
@@ -18,6 +20,14 @@ Nodo *crearNodo(int dato, Nodo *sig){
     nvo->dato=dato;
     nvo->sig=sig;
     return nvo;
+}
+
+void removerNodo(Nodo *cab, int dato){
+    Nodo *p;
+    Nodo *p1;
+    for(p=cab; p || p->dato!=dato; p=p->sig){
+        p1=p;
+    }
 }
 
 void imprimeLI(Nodo *cab){//Funcion mia
@@ -46,13 +56,6 @@ Nodo *CopiListaS(Nodo* cab, Nodo* (*crn)(int, Nodo*)){
     return cab2;
 }
 
-void removerNodo(Nodo *cab, int dato){
-    Nodo *p;
-    Nodo *p1;
-    for(p=cab; p || p->dato!=dato; p=p->sig){
-        p1=p;
-    }
-}
 static Nodo *cab=NULL;
 static Nodo *cab2=NULL;
 

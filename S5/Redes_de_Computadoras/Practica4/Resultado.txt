@@ -1,0 +1,369 @@
+
+
+TRAMA 1
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 3
+
+*** Cabecera LLC ***
+LLC de 3 bytes
+T-U, MMMMM = SABME, -p
+
+TRAMA 2
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 3
+
+*** Cabecera LLC ***
+LLC de 3 bytes
+T-U, MMMMM = UA, -f
+
+TRAMA 3
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 0
+
+TRAMA 4
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 0
+
+TRAMA 5
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 18
+
+*** Cabecera LLC ***
+LLC de 18 bytes
+T-I, N(s) = 0, N(r) = 0
+
+TRAMA 6
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 18
+
+*** Cabecera LLC ***
+LLC de 18 bytes
+T-I, N(s) = 0, N(r) = 1
+
+TRAMA 7
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 1
+
+TRAMA 8
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 1
+
+TRAMA 9
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 172
+
+*** Cabecera LLC ***
+LLC de 172 bytes
+T-I, N(s) = 1, N(r) = 1
+
+TRAMA 10
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 2
+
+TRAMA 11
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 95
+
+*** Cabecera LLC ***
+LLC de 95 bytes
+T-I, N(s) = 1, N(r) = 2
+
+TRAMA 12
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 2
+
+TRAMA 13
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 145
+
+*** Cabecera LLC ***
+LLC de 145 bytes
+T-I, N(s) = 2, N(r) = 2
+
+TRAMA 14
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 3
+
+TRAMA 15
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 70
+
+*** Cabecera LLC ***
+LLC de 70 bytes
+T-I, N(s) = 2, N(r) = 3
+
+TRAMA 16
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 3
+
+TRAMA 17
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 126
+
+*** Cabecera LLC ***
+LLC de 126 bytes
+T-I, N(s) = 3, N(r) = 3
+
+TRAMA 18
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 4
+
+TRAMA 19
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 4
+
+TRAMA 20
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 126
+
+*** Cabecera LLC ***
+LLC de 126 bytes
+T-I, N(s) = 4, N(r) = 4
+
+TRAMA 21
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 5
+
+TRAMA 22
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 5
+
+TRAMA 23
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 18
+
+*** Cabecera LLC ***
+LLC de 18 bytes
+T-I, N(s) = 5, N(r) = 5
+
+TRAMA 24
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 6
+
+TRAMA 25
+** Cabecera Ethernet **
+MAC Destino: 3:0:0:0:0:1
+MAC Origen: 0:4:ac:44:4d:2
+Tamano: 139
+
+*** Cabecera LLC ***
+LLC de 139 bytes
+
+
+TRAMA 26
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 53
+
+*** Cabecera LLC ***
+LLC de 53 bytes
+T-I, N(s) = 6, N(r) = 5
+
+TRAMA 27
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 53
+
+*** Cabecera LLC ***
+LLC de 53 bytes
+T-I, N(s) = 5, N(r) = 7
+
+TRAMA 28
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 18
+
+*** Cabecera LLC ***
+LLC de 18 bytes
+T-I, N(s) = 7, N(r) = 6
+
+TRAMA 29
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 8
+
+TRAMA 30
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 18
+
+*** Cabecera LLC ***
+LLC de 18 bytes
+T-I, N(s) = 8, N(r) = 6
+
+TRAMA 31
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 4
+
+*** Cabecera LLC ***
+LLC de 4 bytes
+T-S, SS = RR, N(r) = 9
+
+TRAMA 32
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:ae:ba
+MAC Origen: 0:2:b3:9c:df:1b
+Tamano: 3
+
+*** Cabecera LLC ***
+LLC de 3 bytes
+T-U, MMMMM = DISC, -p
+
+TRAMA 33
+** Cabecera Ethernet **
+MAC Destino: 0:2:b3:9c:df:1b
+MAC Origen: 0:2:b3:9c:ae:ba
+Tamano: 3
+
+*** Cabecera LLC ***
+LLC de 3 bytes
+T-U, MMMMM = UA, -f
+
+TRAMA 34
+** Cabecera Ethernet **
+MAC Destino: ff:ff:ff:ff:ff:ff
+MAC Origen: 0:23:8b:46:e9:ad
+Tamano: 2054
+
+*** Cabecera tipo ARP ***
+
+TRAMA 35
+** Cabecera Ethernet **
+MAC Destino: 0:23:8b:46:e9:ad
+MAC Origen: 0:1f:45:9d:1e:a2
+Tamano: 2070
+
+TRAMA 36
+** Cabecera Ethernet **
+MAC Destino: 0:1f:45:9d:1e:a2
+MAC Origen: 0:23:8b:46:e9:ad
+Tamano: 2048
+
+*** Cabecera IP ***
+Version: 4
+Tamano de cabecera IP (IHL*4): 24 bytes
+D = 0, T = 0, R = 0, C = 0, O = 0 
+Tipo de servicio:  /-/
+Longitud total: 32834 bytes
+Identificador: 1109
+X = 0, D = 0, M = 32
+Bandera:  /-/
+Offset (desplazamiento): 41096 
+Time to live (TTL): 128 saltos
+Protocolo: 17/UDP
+CheckSum = 27632
+NACK.
+IP Origen: 148.204.57.203
+IP Origen: 148.204.103.2
+Hay opciones.
