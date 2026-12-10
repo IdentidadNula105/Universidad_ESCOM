@@ -48,7 +48,6 @@ while corriendo:
         # Se espera formato "X,Y"
         if "," in cadena:
             datos = cadena.split(',')
-            print(cadena)
             # Validar que llegaron ambos datos y son números
             if len(datos) == 2 and datos[0].isdigit() and datos[1].isdigit():
                 val_x = int(datos[0])
